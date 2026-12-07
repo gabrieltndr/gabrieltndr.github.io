@@ -537,8 +537,7 @@ section{position:relative}
     <label>Besoin<select name="besoin"><option value="Couverture de match">Couverture de match</option><option value="Photos joueur / portrait">Couverture d'un joueur</option><option value="Événement / tournoi">Événement de club</option><option value="Stratégie de communication">Stratégie de communication</option><option value="Accréditation (match / événement)">Accréditation (match / événement)</option><option value="Autre">Autre</option></select></label>
     <label>Lieu<input name="lieu" placeholder="Ville, stade, salle"></label>
     <label class="f">Message<textarea name="msg" placeholder="Quelques mots sur votre projet (facultatif)"></textarea></label>
-    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <div class="sendrow"><button class="btn" type="submit" data-via="mail">Envoyer ma demande</button><button class="btn wa" type="submit" data-via="wa">Envoyer par WhatsApp</button></div>
+    <div class="sendrow"><button class="btn wa" type="submit" data-via="wa">Envoyer ma demande sur WhatsApp</button></div>
     <div class="okmsg" id="ok" role="status"></div>
   </form>
 </div></section>
@@ -599,14 +598,7 @@ form.onsubmit=function(e){e.preventDefault();
   var d=g('date');if(d!='non précisé'){var p=d.split('-');d=p[2]+'/'+p[1]+'/'+p[0]}
   var body='Bonjour Gabriel,\n\nNom / club : '+g('nom')+'\nContact : '+g('contact')+'\nSport : '+g('sport')+'\nBesoin : '+g('besoin')+'\nDate : '+d+'\nLieu : '+g('lieu')+(form.elements.msg.value.trim()?'\n\n'+form.elements.msg.value.trim():'');
   if(via=='wa'){var a=document.createElement('a');a.href='https://wa.me/33659189721?text='+encodeURIComponent(body);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();okb.textContent='Votre demande est prête dans WhatsApp : il ne reste qu\'à appuyer sur « Envoyer ».';okb.classList.add('on');return}
-  if(form.elements._honey.value)return;
-  var bt=form.querySelector('[data-via=mail]');bt.disabled=true;okb.textContent='Envoi en cours…';okb.classList.add('on');
-  var data={_subject:'Demande photo : '+g('nom'),_template:'table',_captcha:'false','Nom / club':g('nom'),'Contact':g('contact'),'Sport':g('sport'),'Besoin':g('besoin'),'Date':d,'Lieu':g('lieu'),'Message':form.elements.msg.value.trim()||'non précisé'};
-  if(/@/.test(g('contact')))data._replyto=g('contact');
-  var ac=window.AbortController?new AbortController():null;if(ac)setTimeout(function(){ac.abort()},9000);
-  fetch('https://formsubmit.co/ajax/gabrieltondeur14@gmail.com',{signal:ac?ac.signal:undefined,method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
-  .then(function(r){return r.json()}).then(function(j){if(String(j.success)!='true')throw 0;okb.textContent='Merci, votre demande est bien envoyée. Je vous réponds rapidement.';form.reset()})
-  .catch(function(){var wl='https://wa.me/33659189721?text='+encodeURIComponent(body),ml='mailto:gabrieltondeur14@gmail.com?subject='+encodeURIComponent('Demande photo : '+g('nom'))+'&body='+encodeURIComponent(body);okb.innerHTML='Le service d\'envoi ne répond pas pour le moment. Votre message est prêt, envoyez-le en un clic <a href="'+wl+'" target="_blank" rel="noopener" style="color:#25D366;text-decoration:underline">par WhatsApp</a> ou <a href="'+ml+'" style="color:#fff;text-decoration:underline">par e-mail</a>.'}).then(function(){bt.disabled=false})};
+};
 document.getElementById('copy').onclick=function(){
   var t='Nom : Gabriel Tondeur\nFonction : Photographe sport\nStructure : SC Hérouville (responsable communication & événementiel)\nVille : Caen (14), Normandie\nDisciplines : football, futsal, handball\nRéférences : SC Hérouville, Vikings de Caen, SM Caen (Ligue 3 : SM Caen contre AS Cannes ; U17 Nationaux), Hérouville Futsal, Caen Football Training\nMatériel : Sony A7 IV, Sony A6400, Sigma 70-200 f/2.8, Tamron 17-70 f/2.8\nTéléphone : 06 59 18 97 21\nE-mail : gabrieltondeur14@gmail.com\nInstagram : @gabrieltndr\nPortfolio : https://gabrieltndr.github.io/photo/';
   var done=function(){document.getElementById('copied').textContent='Informations copiées ✓'};

@@ -537,8 +537,7 @@ section{position:relative}
     <label>Need<select name="besoin"><option value="Couverture de match">Match coverage</option><option value="Photos joueur / portrait">Player coverage</option><option value="Événement / tournoi">Club event</option><option value="Stratégie de communication">Communications strategy</option><option value="Accréditation (match / événement)">Accreditation (match / event)</option><option value="Autre">Other</option></select></label>
     <label>Venue<input name="lieu" placeholder="Town, stadium, hall"></label>
     <label class="f">Message<textarea name="msg" placeholder="A few words about your project (optional)"></textarea></label>
-    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <div class="sendrow"><button class="btn" type="submit" data-via="mail">Send my request</button><button class="btn wa" type="submit" data-via="wa">Send via WhatsApp</button></div>
+    <div class="sendrow"><button class="btn wa" type="submit" data-via="wa">Send my request on WhatsApp</button></div>
     <div class="okmsg" id="ok" role="status"></div>
   </form>
 </div></section>
@@ -599,14 +598,7 @@ form.onsubmit=function(e){e.preventDefault();
   var d=g('date');if(d!='not specified'){var p=d.split('-');d=p[2]+'/'+p[1]+'/'+p[0]}
   var body='Hi Gabriel,\n\nName / club: '+g('nom')+'\nContact: '+g('contact')+'\nSport: '+g('sport')+'\nNeed: '+form.elements.besoin.options[form.elements.besoin.selectedIndex].text+'\nDate: '+d+'\nVenue: '+g('lieu')+(form.elements.msg.value.trim()?'\n\n'+form.elements.msg.value.trim():'');
   if(via=='wa'){var a=document.createElement('a');a.href='https://wa.me/33659189721?text='+encodeURIComponent(body);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();okb.textContent='Your request is ready in WhatsApp: just press Send.';okb.classList.add('on');return}
-  if(form.elements._honey.value)return;
-  var bt=form.querySelector('[data-via=mail]');bt.disabled=true;okb.textContent='Sending…';okb.classList.add('on');
-  var data={_subject:'Photo request: '+g('nom'),_template:'table',_captcha:'false','Nom / club':g('nom'),'Contact':g('contact'),'Sport':g('sport'),'Besoin':g('besoin'),'Date':d,'Lieu':g('lieu'),'Message':form.elements.msg.value.trim()||'not specified'};
-  if(/@/.test(g('contact')))data._replyto=g('contact');
-  var ac=window.AbortController?new AbortController():null;if(ac)setTimeout(function(){ac.abort()},9000);
-  fetch('https://formsubmit.co/ajax/gabrieltondeur14@gmail.com',{signal:ac?ac.signal:undefined,method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
-  .then(function(r){return r.json()}).then(function(j){if(String(j.success)!='true')throw 0;okb.textContent='Thank you, your request has been sent. I\'ll get back to you quickly.';form.reset()})
-  .catch(function(){var wl='https://wa.me/33659189721?text='+encodeURIComponent(body),ml='mailto:gabrieltondeur14@gmail.com?subject='+encodeURIComponent('Photo request: '+g('nom'))+'&body='+encodeURIComponent(body);okb.innerHTML='The sending service isn\'t responding right now. Your message is ready, send it in one click <a href="'+wl+'" target="_blank" rel="noopener" style="color:#25D366;text-decoration:underline">via WhatsApp</a> or <a href="'+ml+'" style="color:#fff;text-decoration:underline">by email</a>.'}).then(function(){bt.disabled=false})};
+};
 document.getElementById('copy').onclick=function(){
   var t='Name: Gabriel Tondeur\nRole: Sports photographer\nOrganisation: SC Hérouville (Head of Communications & Events)\nCity: Caen (14), Normandy, France\nSports: football, futsal, handball\nReferences: SC Hérouville, Vikings de Caen, SM Caen (Ligue 3: SM Caen vs AS Cannes; U17 National), Hérouville Futsal, Caen Football Training\nGear: Sony A7 IV, Sony A6400, Sigma 70-200 f/2.8, Tamron 17-70 f/2.8\nPhone: +33 6 59 18 97 21\nEmail: gabrieltondeur14@gmail.com\nInstagram: @gabrieltndr\nPortfolio: https://gabrieltndr.github.io/photo/en/';
   var done=function(){document.getElementById('copied').textContent='Details copied ✓'};
