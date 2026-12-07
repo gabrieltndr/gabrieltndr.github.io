@@ -395,6 +395,16 @@ form{width:100%;text-align:left}
 .okmsg{text-align:center}
 footer .wrap{justify-content:center;text-align:center;flex-direction:column;align-items:center}
 .igmore{text-align:center}
+
+/* décor dessiné */
+.deco{position:absolute;inset:0;pointer-events:none;z-index:3;overflow:hidden}
+section{position:relative}
+.deco img{position:absolute;opacity:.55;pointer-events:none;user-select:none}
+.deco .sym{pointer-events:auto;cursor:help;transition:opacity .2s}
+.deco .sym:hover,.deco .sym.on{opacity:.95}
+.decotip{position:absolute;z-index:4;transform:translate(-50%,-100%);background:none;color:#fff;font-size:.9rem;font-weight:600;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.decotip.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.deco .sym{transition:none}}
 </style>
 </head>
 <body>
@@ -593,5 +603,39 @@ function bars(){var y=scrollY,r=ct.getBoundingClientRect(),inC=r.top<innerHeight
 addEventListener('scroll',bars,{passive:true});bars();
 </script>
 <script data-goatcounter="https://gabrieltndr.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function(){
+var OBJ=["maillot10", "ballon", "crampons", "coupe", "sifflet", "appareil", "corner", "chrono", "brassard"],SYM={"viking": "The Viking mask of Vikings de Caen", "chateau": "The Hérouville water tower", "hache": "The axe of Caen Football Training", "eiffel": "The Eiffel Tower of Sporting Club Paris", "lys": "The fleur-de-lis of FC Versailles", "lampe": "The miner's lamp of RC Lens", "dragon": "The winged dragon of AS Cannes", "lion": "The Norman lion"},P='../img/deco/';
+var ids=['instagram','apropos','clubs','prestations','accreditation','contact'];
+function rnd(seed){return function(){seed=(seed*9301+49297)%233280;return seed/233280}}
+var syms=Object.keys(SYM),si=0,oi=0;
+function place(){
+  document.querySelectorAll('.deco,.decotip').forEach(function(e){e.remove()});
+  var small=innerWidth<760,sz=small?34:52;
+  ids.forEach(function(id,n){
+    var sec=document.getElementById(id);if(!sec)return;
+    var R=sec.getBoundingClientRect(),W=R.width,H=R.height,r=rnd(n*97+11);
+    var boxes=[].map.call(sec.querySelectorAll('h2,h3,p,dl,form,.ig,.svc article,.clubs div,.proof,.ph,.links,.btn,.band,.tabs,.igmore,.side2,.about'),function(e){var b=e.getBoundingClientRect();return [b.left-R.left-18,b.top-R.top-18,b.right-R.left+18,b.bottom-R.top+18]});
+    var layer=document.createElement('div');layer.className='deco';layer.setAttribute('aria-hidden','true');
+    var want=Math.max(3,Math.min(small?4:9,Math.round(W*H/(small?140000:110000)))),placed=[],tries=0;
+    while(placed.length<want&&tries<400){tries++;
+      var x=r()*(W-sz),y=r()*(H-sz);
+      var hit=boxes.some(function(b){return x+sz>b[0]&&x<b[2]&&y+sz>b[1]&&y<b[3]})||placed.some(function(p){return Math.abs(p[0]-x)<sz*1.6&&Math.abs(p[1]-y)<sz*1.6});
+      if(hit)continue;placed.push([x,y]);
+      var isSym=placed.length%2==0,k=isSym?syms[si++%syms.length]:OBJ[oi++%OBJ.length];
+      var im=new Image();im.src=P+(isSym?'sym-':'')+k+'.svg';im.alt='';im.style.left=x+'px';im.style.top=y+'px';im.style.width=(sz*(0.85+r()*0.35))+'px';im.style.transform='rotate('+Math.round(r()*40-20)+'deg)';
+      if(isSym){im.className='sym';im.dataset.t=SYM[k];im.tabIndex=-1}
+      layer.appendChild(im)}
+    sec.appendChild(layer)});
+}
+var tip=null;
+function show(e){var t=e.target;if(!t.classList||!t.classList.contains('sym'))return;hide();var sec=t.closest('section');tip=document.createElement('span');tip.className='decotip';tip.textContent=t.dataset.t;sec.appendChild(tip);tip.style.left=(t.offsetLeft+t.offsetWidth/2)+'px';tip.style.top=(t.offsetTop-6)+'px';t.classList.add('on');requestAnimationFrame(function(){tip&&tip.classList.add('on')})}
+function hide(){if(tip){tip.remove();tip=null}document.querySelectorAll('.deco .sym.on').forEach(function(e){e.classList.remove('on')})}
+document.addEventListener('mouseover',show);document.addEventListener('mouseout',function(e){if(e.target.classList&&e.target.classList.contains('sym'))hide()});
+document.addEventListener('click',function(e){if(e.target.classList&&e.target.classList.contains('sym')){show(e)}else hide()});
+var to;addEventListener('resize',function(){clearTimeout(to);to=setTimeout(function(){si=0;oi=0;place()},250)});
+addEventListener('load',function(){si=0;oi=0;place()});
+})();
+</script>
 </body>
 </html>
