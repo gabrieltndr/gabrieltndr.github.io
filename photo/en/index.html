@@ -412,6 +412,13 @@ section{position:relative}
 .dust{position:absolute;z-index:6;pointer-events:none;font-family:"DynaPuff",sans-serif;font-weight:700;color:#fff;white-space:pre;text-shadow:0 0 8px rgba(183,188,191,.9),0 0 18px rgba(255,255,255,.5);animation:dust 2.4s ease-out forwards}
 @keyframes dust{0%{opacity:0;transform:translate(-50%,-50%) scale(1.3)}8%{opacity:1;transform:translate(-50%,-50%) scale(1)}65%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(.9)}}
 @media (prefers-reduced-motion:reduce){.dust{animation-duration:.6s}}
+.mobnote{display:none;font-size:.82rem;color:var(--mut);margin-bottom:8px}
+@media(max-width:759px){.mobnote{display:block}}
+.inapp{position:fixed;left:0;right:0;bottom:0;z-index:90;padding:22px 22px calc(22px + env(safe-area-inset-bottom));background:rgba(9,11,90,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);text-align:center;transform:translateY(110%);transition:transform .4s}
+.inapp.on{transform:none}
+.inapp b{display:block;font-family:"DynaPuff",sans-serif;font-weight:700;color:var(--silver);font-size:1.15rem;line-height:1.2;margin-bottom:6px}
+.inapp p{font-size:.95rem;color:var(--txt);margin:0 0 10px}
+.inapp button{background:none;border:0;color:#fff;font:600 1rem "Baloo 2",sans-serif;text-decoration:underline;text-underline-offset:6px;cursor:pointer;padding:6px 10px}
 </style>
 </head>
 <body>
@@ -536,7 +543,7 @@ section{position:relative}
   </form>
 </div></section>
 
-<footer><div class="wrap"><span>© Gabriel Tondeur, sports photographer in Caen. <a href="../mentions-legales.html" style="text-decoration:underline">Legal notice</a></span><a href="../../">My communications and events profile (FR)</a></div></footer>
+<footer><div class="wrap"><p class="mobnote">* On a phone, the site works best opened in your browser (Safari or Chrome).</p><span>© Gabriel Tondeur, sports photographer in Caen. <a href="../mentions-legales.html" style="text-decoration:underline">Legal notice</a></span><a href="../../">My communications and events profile (FR)</a></div></footer>
 
 <a class="fab" id="fab" href="https://wa.me/33659189721?text=Hi%20Gabriel%2C%20I%27d%20like%20a%20photo%20quote." target="_blank" rel="noopener" aria-label="Contact me on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
 <div class="mbar" id="mbar"><a href="#contact" class="btn" data-b="">Work with me</a><a href="https://wa.me/33659189721?text=Hi%20Gabriel%2C%20I%27d%20like%20a%20photo%20quote." class="btn wa" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a></div>
@@ -658,6 +665,13 @@ document.addEventListener('pointerup',drop);document.addEventListener('pointerca
 var to;addEventListener('resize',function(){clearTimeout(to);to=setTimeout(function(){si=0;oi=0;place()},250)});
 addEventListener('load',function(){si=0;oi=0;place();par()});
 })();
+</script>
+<div class="inapp" id="inapp" role="dialog" aria-live="polite"><b>To enjoy all the animations, open the site in your browser.</b><p>Tap ••• at the top right, then “Open in browser”.</p><button type="button" id="inappok">Got it</button></div>
+<script>
+(function(){var ua=navigator.userAgent||'';if(!/Instagram|FBAN|FBAV|FB_IAB|LinkedInApp|musical_ly|Bytedance|TikTok|Snapchat|Line\/|wv\)/i.test(ua))return;
+try{if(sessionStorage.getItem('inappok'))return}catch(e){}
+var p=document.getElementById('inapp');setTimeout(function(){p.classList.add('on')},1200);
+document.getElementById('inappok').onclick=function(){p.classList.remove('on');try{sessionStorage.setItem('inappok','1')}catch(e){}}})();
 </script>
 </body>
 </html>
