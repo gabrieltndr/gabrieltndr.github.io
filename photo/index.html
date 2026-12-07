@@ -642,7 +642,7 @@ document.addEventListener('click',function(e){if(!(e.target.classList&&e.target.
 
 var ticking=false;function par(){ticking=false;document.querySelectorAll('.deco').forEach(function(l){var r=l.getBoundingClientRect();l.style.setProperty('--s',Math.round(r.top+r.height/2-innerHeight/2)+'px')})}
 addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});
-var PHR={"viking": "Les Vikings attaquent !", "chateau": "Hérouvillais !", "hache": "On tranche dans la défense", "eiffel": "Paris est magique !", "lys": "Un geste royal", "lampe": "Ici c'est Bollaert !", "dragon": "Le dragon crache le feu", "lion": "Rugis, Malherbe !"};
+var PHR={"viking": "Les Vikings attaquent !", "chateau": "Hérouvillais !", "hache": "On tranche dans la défense", "eiffel": "Paris est magique !", "lys": "Un geste royal", "lampe": "Allez les Sang et Or !", "dragon": "Le dragon crache le feu", "lion": "Rugis, Malherbe !"};
 function dust(sec,x,y,ch,sp){var d=document.createElement('span');d.className='dust';d.textContent=ch;var R=sec.getBoundingClientRect();d.style.left=(x-R.left)+'px';d.style.top=(y-R.top)+'px';d.style.fontSize=sp?(9+Math.random()*9)+'px':'24px';if(sp)d.classList.add('sp');else d.style.animationDuration=(2.2+ch.length*.1).toFixed(1)+'s';
   d.style.setProperty('--x',Math.round(sp?Math.random()*40-20:0)+'px');d.style.setProperty('--y',Math.round(sp?-10-Math.random()*30:-34)+'px');d.style.setProperty('--a','0deg');sec.appendChild(d);d.addEventListener('animationend',function(){d.remove()})}
 var dr=null;
