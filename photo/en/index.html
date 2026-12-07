@@ -407,8 +407,9 @@ section{position:relative}
 .decotip{position:absolute;z-index:4;transform:translate(-50%,-100%);background:none;color:#fff;font-size:.9rem;font-weight:600;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s;text-shadow:0 1px 6px rgba(0,0,0,.6)}
 .decotip.on{opacity:1}
 @media (prefers-reduced-motion:reduce){.deco .sym{transition:none}.deco img{animation:none}}
-.dust{position:absolute;z-index:6;pointer-events:none;font-family:"DynaPuff",sans-serif;font-weight:700;color:#fff;white-space:pre;text-shadow:0 0 8px rgba(183,188,191,.9),0 0 18px rgba(255,255,255,.5);animation:dust 1.3s ease-out forwards}
-@keyframes dust{0%{opacity:1;transform:translate(-50%,-50%) scale(1.15) rotate(0)}100%{opacity:0;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(.55) rotate(var(--a))}}
+.dust.sp{animation-duration:1.1s}
+.dust{position:absolute;z-index:6;pointer-events:none;font-family:"DynaPuff",sans-serif;font-weight:700;color:#fff;white-space:pre;text-shadow:0 0 8px rgba(183,188,191,.9),0 0 18px rgba(255,255,255,.5);animation:dust 2.4s ease-out forwards}
+@keyframes dust{0%{opacity:0;transform:translate(-50%,-50%) scale(1.3)}8%{opacity:1;transform:translate(-50%,-50%) scale(1)}65%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(.9)}}
 @media (prefers-reduced-motion:reduce){.dust{animation-duration:.6s}}
 </style>
 </head>
@@ -629,7 +630,7 @@ function place(){
       if(hit)continue;placed.push([x,y]);
       var isSym=true,k=syms[si++%syms.length];
       var im=new Image();im.src=P+(isSym?'sym-':'')+k+'.svg';im.alt='';im.style.left=x+'px';im.style.top=y+'px';im.style.width=(sz*(0.85+r()*0.35))+'px';im.style.setProperty('--r',Math.round(r()*40-20)+'deg');im.style.setProperty('--dx',Math.round((r()<.5?-1:1)*(25+r()*30))+'px');im.style.setProperty('--dy',Math.round(-(25+r()*40))+'px');im.style.setProperty('--rr',Math.round((r()<.5?-1:1)*(12+r()*16))+'deg');im.style.setProperty('--k',(r()*.36-.18).toFixed(3));im.style.animationDuration=(1.8+r()*1.8).toFixed(1)+'s';im.style.animationDelay=(-r()*4).toFixed(1)+'s';
-      if(isSym){im.className='sym';im.dataset.t=SYM[k];im.tabIndex=-1}
+      if(isSym){im.className='sym';im.dataset.t=SYM[k];im.dataset.k=k;im.tabIndex=-1}
       layer.appendChild(im)}
     sec.appendChild(layer)});
 }
@@ -641,14 +642,14 @@ document.addEventListener('click',function(e){if(!(e.target.classList&&e.target.
 
 var ticking=false;function par(){ticking=false;document.querySelectorAll('.deco').forEach(function(l){var r=l.getBoundingClientRect();l.style.setProperty('--s',Math.round(r.top+r.height/2-innerHeight/2)+'px')})}
 addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});
-var PHR=["GOOOOAAAAALLLL", "That's the shot!", "What a save!", "Top bins!", "Click, and it's in the bag"];
-function dust(sec,x,y,ch){var d=document.createElement('span');d.className='dust';d.textContent=ch;var R=sec.getBoundingClientRect();d.style.left=(x-R.left)+'px';d.style.top=(y-R.top)+'px';d.style.fontSize=(15+Math.random()*12)+'px';
-  d.style.setProperty('--x',Math.round(Math.random()*60-30)+'px');d.style.setProperty('--y',Math.round(-30-Math.random()*50)+'px');d.style.setProperty('--a',Math.round(Math.random()*60-30)+'deg');sec.appendChild(d);d.addEventListener('animationend',function(){d.remove()})}
+var PHR={"viking": "The Vikings attack!", "chateau": "It's buzzing by the water tower", "hache": "Cutting through the defence", "eiffel": "Paris is magic!", "lys": "A royal touch", "lampe": "This is Bollaert!", "dragon": "The dragon breathes fire", "lion": "Roar, Malherbe!"};
+function dust(sec,x,y,ch,sp){var d=document.createElement('span');d.className='dust';d.textContent=ch;var R=sec.getBoundingClientRect();d.style.left=(x-R.left)+'px';d.style.top=(y-R.top)+'px';d.style.fontSize=sp?(9+Math.random()*9)+'px':'24px';if(sp)d.classList.add('sp');
+  d.style.setProperty('--x',Math.round(sp?Math.random()*40-20:0)+'px');d.style.setProperty('--y',Math.round(sp?-10-Math.random()*30:-34)+'px');d.style.setProperty('--a','0deg');sec.appendChild(d);d.addEventListener('animationend',function(){d.remove()})}
 var dr=null;
 document.addEventListener('pointerdown',function(e){var t=e.target;if(!t.classList||!t.classList.contains('sym'))return;e.preventDefault();var cs=getComputedStyle(t),m=new DOMMatrix(cs.transform);
-  dr={acc:0,ph:PHR[Math.floor(Math.random()*PHR.length)],pi:0,lx:e.clientX,ly:e.clientY,t:t,x0:e.clientX,y0:e.clientY,l:t.offsetLeft+m.m41,tp:t.offsetTop+m.m42,moved:false,id:e.pointerId};t.setPointerCapture(e.pointerId);t.classList.add('drag');t.style.left=dr.l+'px';t.style.top=dr.tp+'px';hide()});
+  dr={acc:14,ph:PHR[t.dataset.k]||'',pi:0,lx:e.clientX,ly:e.clientY,t:t,x0:e.clientX,y0:e.clientY,l:t.offsetLeft+m.m41,tp:t.offsetTop+m.m42,moved:false,id:e.pointerId};t.setPointerCapture(e.pointerId);t.classList.add('drag');t.style.left=dr.l+'px';t.style.top=dr.tp+'px';hide()});
 document.addEventListener('pointermove',function(e){if(!dr||e.pointerId!==dr.id)return;var dx=e.clientX-dr.x0,dy=e.clientY-dr.y0;if(Math.abs(dx)+Math.abs(dy)>4)dr.moved=true;
-  dr.acc+=Math.hypot(e.clientX-dr.lx,e.clientY-dr.ly);dr.lx=e.clientX;dr.ly=e.clientY;while(dr.acc>13){dr.acc-=13;var ch=dr.ph.charAt(dr.pi%dr.ph.length);dr.pi++;if(dr.pi>=dr.ph.length){dr.pi=0;dr.ph=PHR[Math.floor(Math.random()*PHR.length)];dr.acc-=40}if(ch!==' ')dust(dr.t.closest('section'),e.clientX,e.clientY,ch)}
+  var stp=Math.hypot(e.clientX-dr.lx,e.clientY-dr.ly);dr.acc+=stp;dr.pa=(dr.pa||0)+stp;dr.lx=e.clientX;dr.ly=e.clientY;var sec=dr.t.closest('section');while(dr.acc>16){dr.acc-=16;dust(sec,e.clientX+(Math.random()*16-8),e.clientY+(Math.random()*16-8),'✦',1)}if(dr.ph&&(!dr.said||dr.pa>320)){dr.said=1;dr.pa=0;dust(sec,e.clientX,e.clientY-38,dr.ph,0)}
   var lay=dr.t.parentNode,W=lay.clientWidth-dr.t.offsetWidth,H=lay.clientHeight-dr.t.offsetHeight;dr.t.style.left=Math.max(0,Math.min(W,dr.l+dx))+'px';dr.t.style.top=Math.max(0,Math.min(H,dr.tp+dy))+'px'});
 function drop(e){if(!dr||e.pointerId!==dr.id)return;var t=dr.t,moved=dr.moved;dr=null;t.classList.remove('drag');if(!moved)show({target:t})}
 document.addEventListener('pointerup',drop);document.addEventListener('pointercancel',drop);
