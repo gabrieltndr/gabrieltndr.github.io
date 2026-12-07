@@ -401,7 +401,8 @@ footer .wrap{justify-content:center;text-align:center;flex-direction:column;alig
 section{position:relative}
 .deco img{position:absolute;opacity:.55;pointer-events:none;user-select:none;transform:rotate(var(--r));animation:flotte 9s ease-in-out infinite alternate}
 @keyframes flotte{from{transform:translate(0,0) rotate(var(--r))}to{transform:translate(var(--dx),var(--dy)) rotate(calc(var(--r) + 8deg))}}
-.deco .sym{pointer-events:auto;cursor:help;transition:opacity .2s}
+.deco .sym{pointer-events:auto;cursor:grab;transition:opacity .2s;touch-action:none;-webkit-user-drag:none}
+.deco .sym.drag{cursor:grabbing;animation:none!important;opacity:1;z-index:5;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
 .deco .sym:hover,.deco .sym.on{opacity:.95}
 .decotip{position:absolute;z-index:4;transform:translate(-50%,-100%);background:none;color:#fff;font-size:.9rem;font-weight:600;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s;text-shadow:0 1px 6px rgba(0,0,0,.6)}
 .decotip.on{opacity:1}
@@ -606,7 +607,7 @@ addEventListener('scroll',bars,{passive:true});bars();
 <script data-goatcounter="https://gabrieltndr.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
 (function(){
-var OBJ=["maillot10", "ballon", "crampons", "coupe", "sifflet", "appareil", "corner", "chrono", "brassard"],SYM={"viking": "The Viking mask of Vikings de Caen", "chateau": "The Hérouville water tower", "hache": "The axe of Caen Football Training", "eiffel": "The Eiffel Tower of Sporting Club Paris", "lys": "The fleur-de-lis of FC Versailles", "lampe": "The miner's lamp of RC Lens", "dragon": "The winged dragon of AS Cannes", "lion": "The Norman lion"},P='../img/deco/';
+var OBJ=["maillot10", "ballon", "crampons", "coupe", "sifflet", "appareil", "corner", "chrono", "brassard"],SYM={"viking": "The Viking mask of Vikings de Caen", "chateau": "The Hérouville water tower", "hache": "The axe of Caen Football Training", "eiffel": "The Eiffel Tower of Sporting Club Paris", "lys": "The fleur-de-lis of FC Versailles", "lampe": "The miner's lamp of RC Lens", "dragon": "The winged dragon of AS Cannes", "lion": "The Norman lion of SM Caen"},P='../img/deco/';
 var ids=['instagram','apropos','clubs','prestations','accreditation','contact'];
 function rnd(seed){return function(){seed=(seed*9301+49297)%233280;return seed/233280}}
 var syms=Object.keys(SYM),si=0,oi=0;
@@ -633,7 +634,15 @@ var tip=null;
 function show(e){var t=e.target;if(!t.classList||!t.classList.contains('sym'))return;hide();var sec=t.closest('section');tip=document.createElement('span');tip.className='decotip';tip.textContent=t.dataset.t;sec.appendChild(tip);tip.style.left=(t.offsetLeft+t.offsetWidth/2)+'px';tip.style.top=(t.offsetTop-6)+'px';t.classList.add('on');requestAnimationFrame(function(){tip&&tip.classList.add('on')})}
 function hide(){if(tip){tip.remove();tip=null}document.querySelectorAll('.deco .sym.on').forEach(function(e){e.classList.remove('on')})}
 document.addEventListener('mouseover',show);document.addEventListener('mouseout',function(e){if(e.target.classList&&e.target.classList.contains('sym'))hide()});
-document.addEventListener('click',function(e){if(e.target.classList&&e.target.classList.contains('sym')){show(e)}else hide()});
+document.addEventListener('click',function(e){if(!(e.target.classList&&e.target.classList.contains('sym')))hide()});
+var dr=null;
+document.addEventListener('pointerdown',function(e){var t=e.target;if(!t.classList||!t.classList.contains('sym'))return;e.preventDefault();var cs=getComputedStyle(t),m=new DOMMatrix(cs.transform);
+  dr={t:t,x0:e.clientX,y0:e.clientY,l:t.offsetLeft+m.m41,tp:t.offsetTop+m.m42,moved:false,id:e.pointerId};t.setPointerCapture(e.pointerId);t.classList.add('drag');t.style.left=dr.l+'px';t.style.top=dr.tp+'px';hide()});
+document.addEventListener('pointermove',function(e){if(!dr||e.pointerId!==dr.id)return;var dx=e.clientX-dr.x0,dy=e.clientY-dr.y0;if(Math.abs(dx)+Math.abs(dy)>4)dr.moved=true;
+  var lay=dr.t.parentNode,W=lay.clientWidth-dr.t.offsetWidth,H=lay.clientHeight-dr.t.offsetHeight;dr.t.style.left=Math.max(0,Math.min(W,dr.l+dx))+'px';dr.t.style.top=Math.max(0,Math.min(H,dr.tp+dy))+'px'});
+function drop(e){if(!dr||e.pointerId!==dr.id)return;var t=dr.t,moved=dr.moved;dr=null;t.classList.remove('drag');if(!moved)show({target:t})}
+document.addEventListener('pointerup',drop);document.addEventListener('pointercancel',drop);
+
 var to;addEventListener('resize',function(){clearTimeout(to);to=setTimeout(function(){si=0;oi=0;place()},250)});
 addEventListener('load',function(){si=0;oi=0;place()});
 })();
