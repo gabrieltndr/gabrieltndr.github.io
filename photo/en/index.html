@@ -349,6 +349,18 @@ button.btn{border:0}
 .hero .cta{gap:10px 34px}
 .sendrow{gap:10px 30px}
 .mbar{background:rgba(15,15,13,.96)}
+
+/* moins de codes « modèle » */
+.lbl,form label,nav ul a,.btn,.hero .ttl span{text-transform:none!important;letter-spacing:0!important}
+.lbl{font-size:.95rem;font-weight:500}
+.hero .lbl.acc{font-size:1rem;color:#F4F1EA;margin-bottom:6px}
+nav ul a{font-size:.95rem;font-weight:500}
+.btn{font-size:1rem!important;font-weight:600}
+form label{font-size:.9rem;font-weight:500}
+.head{display:block}
+.head p{margin-top:14px}
+.acc{color:inherit}
+.about .h{color:var(--txt)}
 </style>
 </head>
 <body>
@@ -367,24 +379,24 @@ button.btn{border:0}
 <header class="hero" id="top">
   <img src="../img/hero.jpg" alt="Handball action, Vikings de Caen" fetchpriority="high">
   <div class="wrap">
-    <p class="lbl acc">Based in Caen, Normandy, France</p>
-    <h1 class="ttl">GabrielTNDR<span>Photographer</span></h1>
+    <p class="lbl acc">Based in Caen, France</p>
+    <h1 class="ttl">GabrielTNDR</h1>
     <div class="row">
-      <p class="sub">Football, handball and futsal in Normandy.<br>Matches, behind the scenes and club events.</p>
+      <p class="sub">Sports photographer, pitchside across Normandy.</p>
       <div class="cta"><a href="#portfolio" class="btn">See Gabriel's work</a><a href="#contact" class="btn o" data-b="">Work with Gabriel</a><a href="#accreditation" class="btn o">Confirm Gabriel's accreditation</a></div>
     </div>
   </div>
 </header>
 
 <section id="portfolio"><div class="wrap">
-  <div class="head rv"><h2 class="h">Portfolio</h2><p>A tight selection, sport by sport. Click a photo to open it full size and see its settings.</p></div>
+  <div class="head rv"><h2 class="h">Portfolio</h2></div>
   <div class="tabs" role="tablist" id="tabs"></div>
   <div class="grid" id="grid" role="tabpanel"></div>
   <div class="band rv"><p>Images like these for your club?</p><div><a href="#contact" class="btn" data-b="Couverture de match">Work with Gabriel</a></div></div>
 </div></section>
 
 <section id="instagram"><div class="wrap">
-  <div class="head rv"><h2 class="h">Latest <span class="acc">posts</span></h2><p>My recent posts on Instagram.</p></div>
+  <div class="head rv"><h2 class="h">On Instagram</h2></div>
   <div class="ig ig3 rv"><a href="https://www.instagram.com/p/DghXEEGjvnK/" target="_blank" rel="noopener"><img src="../img/ig/smcaen-ascannes.jpg" alt="Instagram post SM Caen vs AS Cannes" loading="lazy"><span><b>SM Caen vs AS Cannes</b>Ligue 3, 4 December</span></a><a href="https://www.instagram.com/p/DgW-qKxjvLM/" target="_blank" rel="noopener"><img src="../img/ig/cest-cadeau.jpg" alt="Instagram post C'est cadeau" loading="lazy"><span><b>C'est cadeau</b>29 November</span></a><a href="https://www.instagram.com/p/Df7Se6Zjkgl/" target="_blank" rel="noopener"><img src="../img/ig/unposted.jpg" alt="Instagram post Unposted" loading="lazy"><span><b>Unposted</b>19 November</span></a></div>
   <p class="igmore rv"><a href="https://www.instagram.com/gabrieltndr/" target="_blank" rel="noopener" class="btn o">See everything on Instagram</a></p>
 </div></section>
@@ -392,8 +404,7 @@ button.btn{border:0}
 <section id="apropos"><div class="wrap about">
   <div class="ph rv"><img src="../img/gabriel.jpg" alt="Gabriel Tondeur pitchside, camera in hand" loading="lazy"></div>
   <div class="rv">
-    <p class="lbl">About</p>
-    <h2 class="h">Gabriel <span class="acc">Tondeur</span></h2>
+        <h2 class="h">Gabriel Tondeur</h2>
     <p>I am Head of Communications and Events at <span>Sporting Club Hérouville</span>, the football club with the most registered players in Normandy.</p>
     <p>I know what a club needs from a photo, because I'm the one who publishes it afterwards. My images are made to live on the club's social media and with its sponsors.</p>
     <p class="kit" id="materiel"><b>My gear:</b> Sony A7 IV as main body, Sony A6400 as second body, Sigma 70-200 f/2.8 and Tamron 17-70 f/2.8.</p>
@@ -401,7 +412,7 @@ button.btn{border:0}
 </div></section>
 
 <section id="clubs"><div class="wrap">
-  <div class="head rv"><h2 class="h">They <span class="acc">trust me</span></h2><p>The clubs I photograph during the season.</p></div>
+  <div class="head rv"><h2 class="h">The clubs</h2></div>
   <div class="clubs rv">
     <div><img class="lg" src="../img/logos/smcaen.png" alt="Logo SM Caen" loading="lazy" onerror="this.remove()"><b>SM Caen</b><span>Ligue 3 and U17 National</span></div>
     <div><img class="lg" src="../img/logos/sch.png" alt="Logo SC Hérouville" loading="lazy" onerror="this.remove()"><b>SC Hérouville</b><span>Football</span></div>
@@ -418,17 +429,17 @@ button.btn{border:0}
 </div></section>
 
 <section id="prestations"><div class="wrap">
-  <div class="head rv"><h2 class="h">Services</h2><p>Pricing on quote. Tell me the date, the venue and the format, and I'll reply with a proposal. Travel outside Caen is added to the quote.</p></div>
+  <div class="head rv"><h2 class="h">Services</h2><p>Pricing is on quote. Send me the date and the venue and I'll reply quickly. Travel outside Caen is extra.</p></div>
   <div class="svc rv">
-    <article data-b="Couverture de match" tabindex="0" role="link"><h3>Match coverage</h3><p>Pre-match, action, emotion, dressing room. An edited selection delivered within 48 hours. Your season captured for less than €25 per player.</p></article>
-    <article data-b="Photos joueur / portrait" tabindex="0" role="link"><h3>Player coverage</h3><p>A whole match focused on one player, with a few portraits. Ideal for a profile or a recruitment file.</p></article>
-    <article data-b="Événement / tournoi" tabindex="0" role="link"><h3>Club event</h3><p>Tournament, gala, club day, trophy ceremony: the atmosphere and the key moments of the day.</p></article>
-    <article data-b="Stratégie de communication" tabindex="0" role="link"><h3>Communications strategy</h3><p>Consulting for an event or for the whole club, from a club comms manager currently in post.</p></article>
+    <article data-b="Couverture de match" tabindex="0" role="link"><h3>Match coverage</h3><p>I cover the whole match, from the warm-up to the dressing room. You get an edited selection within 48 hours, for less than €25 per player.</p></article>
+    <article data-b="Photos joueur / portrait" tabindex="0" role="link"><h3>Player coverage</h3><p>I follow one player for the whole match, with a few portraits at the end. Handy for a profile or a recruitment file.</p></article>
+    <article data-b="Événement / tournoi" tabindex="0" role="link"><h3>Club event</h3><p>For a tournament or a club day, I stay all day and keep the moments that matter.</p></article>
+    <article data-b="Stratégie de communication" tabindex="0" role="link"><h3>Communications strategy</h3><p>I advise clubs on their communications, for one event or the whole season. It's my job at SCH.</p></article>
   </div>
 </div></section>
 
 <section id="accreditation"><div class="wrap">
-  <div class="head rv"><h2 class="h">Accre<span class="acc">ditation</span></h2><p>For press officers and organisers: everything you need in one place.</p></div>
+  <div class="head rv"><h2 class="h">Accreditation</h2><p>For press officers and organisers.</p></div>
   <div class="acr rv">
     <div class="box"><dl>
       <dt>Name</dt><dd>Gabriel Tondeur</dd>
@@ -442,7 +453,7 @@ button.btn{border:0}
     </dl></div>
     <div class="side2">
       <b>Confirm Gabriel's accreditation</b>
-      <p>Download my sheet or copy my details for your form, then confirm the accreditation in one message.</p>
+      <p>My sheet and details are here for your form. All that's left is to confirm the accreditation.</p>
       <a class="btn" href="#contact" data-b="Accréditation (match / événement)">Confirm Gabriel's accreditation</a>
       <a class="btn l" href="../accreditation-sheet.pdf" download>Download the sheet (PDF)</a>
       <button class="btn l" type="button" id="copy">Copy my details</button>
@@ -453,9 +464,8 @@ button.btn{border:0}
 
 <section id="contact"><div class="wrap contact">
   <div class="rv">
-    <p class="lbl acc">Contact</p>
-    <h2 class="h">Work with<br>Gabriel</h2>
-    <p class="intro">A match, an event, an accreditation: fill in the form and I'll get back to you quickly. Free quote, no commitment.</p>
+        <h2 class="h">Work with<br>Gabriel</h2>
+    <p class="intro">Fill in the form and I'll reply quickly. The quote is free.</p>
     <div class="links">
       <a href="https://wa.me/33659189721" target="_blank" rel="noopener">WhatsApp <span>+33 6 59 18 97 21</span></a>
       <a href="https://www.instagram.com/gabrieltndr/" target="_blank" rel="noopener">Instagram <span>@gabrieltndr</span></a>
