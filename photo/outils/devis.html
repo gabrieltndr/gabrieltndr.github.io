@@ -6,25 +6,24 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Devis, Gabriel Tondeur</title>
 <style>
+@font-face{font-family:"DynaPuff";src:url(../fonts/dynapuff.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Baloo 2";src:url(../fonts/baloo2.woff2) format("woff2");font-weight:400 800;font-display:swap}
+
 /* VOICE: sobre, net, professionnel : un document qu'un club signe
    IDEA: la feuille de match / le document officiel, en-tête noir comme le site
    PICTURE: le devis lui-même, A4, éditable à l'écran
-   COLOUR and TYPE: noir #0F0F0D, blanc papier, accent fluo #D9F24A ; Anton + Inter (DA du portfolio)
+   COLOUR and TYPE: noir #0F0F0D, blanc papier, accent fluo #D9F24A ; DynaPuff + Baloo 2 (DA du portfolio)
    LAYOUT: barre d'outils au-dessus, feuille A4 centrée, impression en une page */
-@font-face{font-family:"Anton";src:url(../fonts/anton.woff) format("woff")}
-@font-face{font-family:"Inter";src:url(../fonts/inter-400.woff) format("woff");font-weight:400}
-@font-face{font-family:"Inter";src:url(../fonts/inter-500.woff) format("woff");font-weight:500}
-@font-face{font-family:"Inter";src:url(../fonts/inter-600.woff) format("woff");font-weight:600 700}
 @page{size:A4;margin:0}
 :root{--ink:#141412;--bg:#0F0F0D;--mut:#6d6a62;--line:#e3e0d8;--soft:#f5f3ee;--acc:#D9F24A}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-body{background:#2a2a26;font:15px/1.5 Inter,Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.h{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.92}
+body{background:#2a2a26;font:15px/1.5 "Baloo 2",Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.h{font-family:"DynaPuff",system-ui,sans-serif;font-weight:700;line-height:1}
 /* toolbar */
 .bar{position:sticky;top:0;z-index:10;background:var(--bg);color:#EFEBE1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px max(3vw,12px);border-bottom:1px solid #333}
-.bar b{font-family:Anton,sans-serif;font-weight:400;font-size:1.2rem;margin-right:auto}
+.bar b{font-family:"DynaPuff",system-ui,sans-serif;font-weight:700;font-size:0.94rem;margin-right:auto}
 .bar b span{color:var(--acc)}
-.bar button,.bar select{font:600 13px Inter,sans-serif;letter-spacing:.06em;padding:10px 14px;border:0;cursor:pointer;background:#22221e;color:#EFEBE1;min-height:40px}
+.bar button,.bar select{font:600 13px "Baloo 2",sans-serif;letter-spacing:.06em;padding:10px 14px;border:0;cursor:pointer;background:#22221e;color:#EFEBE1;min-height:40px}
 .bar button.p{background:var(--acc);color:#111}
 .bar button:hover{filter:brightness(1.15)}
 .bar label{font-size:12px;color:#bbb;display:flex;align-items:center;gap:6px}
@@ -60,7 +59,7 @@ td.x button{border:0;background:none;color:#b33;font-size:14px;cursor:pointer;wi
 .tot dt,.tot dd{padding:1.2mm 0;border-bottom:1px solid var(--line)}
 .tot dd{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .tot .big dt,.tot .big dd{background:var(--acc);border:0;padding:3mm;font-weight:700;font-size:11pt}
-.tot .big dt{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.02em}
+.tot .big dt{font-family:"DynaPuff",system-ui,sans-serif;font-weight:700;}
 .cond{font-size:7.3pt;line-height:1.38;color:#3b3a36}
 .cond h3,.sign h3{font-size:7pt;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-bottom:1.5mm}
 .cond ul{list-style:none;display:grid;gap:.8mm}
@@ -83,6 +82,10 @@ footer{background:var(--acc);padding:3.5mm 14mm;display:flex;justify-content:spa
   header .doc{text-align:left}
   table{font-size:12px}
 }
+
+.btn,button.btn,.tag,.hero .lbl.acc{border-radius:999px}
+.lang{border-radius:999px}
+input,select,textarea{font-family:"Baloo 2",system-ui,sans-serif}
 </style>
 </head>
 <body>
