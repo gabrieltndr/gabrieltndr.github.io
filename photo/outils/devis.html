@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Devis — Gabriel Tondeur</title>
+<title>Devis, Gabriel Tondeur</title>
 <style>
-/* VOICE: sobre, net, professionnel — un document qu'un club signe
+/* VOICE: sobre, net, professionnel : un document qu'un club signe
    IDEA: la feuille de match / le document officiel, en-tête noir comme le site
    PICTURE: le devis lui-même, A4, éditable à l'écran
    COLOUR and TYPE: noir #0F0F0D, blanc papier, accent fluo #D9F24A ; Anton + Inter (DA du portfolio)
@@ -157,7 +157,7 @@ function blank(){const d=new Date();return{num:nextNum(false),date:d.toLocaleDat
 function nextNum(bump){let n=store.get('seq',1);if(bump){n++;store.set('seq',n)}return 'D-'+new Date().getFullYear()+'-'+String(n).padStart(3,'0')}
 if(!st)st=blank();
 const sel=$('#add');
-[['Prestations',T.prestations],['Options',T.options.filter(o=>!o.pct)]].forEach(([g,list])=>{const og=document.createElement('optgroup');og.label=g;list.forEach(o=>{const op=document.createElement('option');op.value=o.id;op.textContent=o.nom+' — '+(o.prix?(o.prix%1?o.prix.toFixed(2).replace('.',','):o.prix)+' €'+(o.unite?' / '+o.unite:''):'montant à compléter');og.appendChild(op)});sel.appendChild(og)});
+[['Prestations',T.prestations],['Options',T.options.filter(o=>!o.pct)]].forEach(([g,list])=>{const og=document.createElement('optgroup');og.label=g;list.forEach(o=>{const op=document.createElement('option');op.value=o.id;op.textContent=o.nom+' : '+(o.prix?(o.prix%1?o.prix.toFixed(2).replace('.',','):o.prix)+' €'+(o.unite?' / '+o.unite:''):'montant à compléter');og.appendChild(op)});sel.appendChild(og)});
 const pub=T.options.find(o=>o.pct);const op=document.createElement('option');op.value='pub';op.textContent=pub.nom+' (+'+pub.pct+' %)';sel.appendChild(op);
 function save(){store.set('draft',st)}
 function fields(){document.querySelectorAll('[data-k]').forEach(el=>{const k=el.dataset.k;
@@ -195,7 +195,7 @@ $('#nouveau').onclick=()=>{if(st.lines.length&&!$('#nouveau').dataset.c){$('#nou
   delete $('#nouveau').dataset.c;$('#nouveau').textContent='Nouveau devis';const n=nextNum(true);st=blank();st.num=n;save();
   document.querySelectorAll('[data-k]').forEach(el=>{if(!SELLER.includes(el.dataset.k))el.textContent=el.dataset.k==='num'?st.num:el.dataset.k==='date'?st.date:el.defaultText});fields();render()};
 document.querySelectorAll('[data-k]').forEach(el=>el.defaultText=el.textContent);
-$('#print').onclick=()=>{document.activeElement&&document.activeElement.blur();const t=document.title;document.title=(st.num||'Devis')+' - '+(st.f.cNom||'client');window.print();setTimeout(()=>document.title=t,500)};
+$('#print').onclick=()=>{document.activeElement&&document.activeElement.blur();const t=document.title;document.title=(st.num||'Devis')+' '+(st.f.cNom||'client');window.print();setTimeout(()=>document.title=t,500)};
 fields();render();
 }
 </script>

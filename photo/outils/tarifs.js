@@ -1,4 +1,4 @@
-// Grille tarifaire 2026 — Gabriel Tondeur, photographe sport & communication (Caen)
+// Grille tarifaire 2026, Gabriel Tondeur, photographe sport & communication (Caen)
 // Prix nets. En franchise de TVA, HT = TTC. Modifier ici : le devis et la grille se mettent à jour.
 window.TARIFS = {
   maj: "Novembre 2026",

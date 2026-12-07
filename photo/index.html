@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gabriel Tondeur — Photographe sport · Caen</title>
+<title>Gabriel Tondeur | Photographe sport, Caen</title>
 <meta name="description" content="Gabriel Tondeur, photographe sport basé à Caen. Football, handball, futsal : couverture de matchs, média days, événements et contenus pour les réseaux.">
-<meta property="og:title" content="Gabriel Tondeur — Photographe sport · Caen">
+<meta property="og:title" content="Gabriel Tondeur | Photographe sport, Caen">
 <meta property="og:description" content="Couverture de matchs, média days, événements et contenus réseaux. Basé à Caen, Normandie.">
 <meta property="og:image" content="https://gabrieltndr.github.io/photo/img/hero.jpg">
 <meta property="og:url" content="https://gabrieltndr.github.io/photo/">
@@ -297,7 +297,7 @@ nav .right{display:flex;align-items:center}
 
 <header class="hero" id="top">
   <img src="img/hero.jpg" alt="Action de handball, Vikings de Caen" fetchpriority="high">
-  <span class="side">Portfolio · Saison 2026–2027</span>
+  <span class="side">Portfolio · Saison 2026/2027</span>
   <div class="wrap">
     <p class="lbl acc">Basé à Caen · Normandie</p>
     <h1 class="h">Photographe<br>sport</h1>
@@ -393,7 +393,7 @@ nav .right{display:flex;align-items:center}
       <dt>Fonction</dt><dd>Photographe sport · responsable communication &amp; événementiel du SC Hérouville</dd>
       <dt>Basé à</dt><dd>Caen (14), Normandie</dd>
       <dt>Disciplines</dt><dd>Football, futsal, handball</dd>
-      <dt>Références</dt><dd>SC Hérouville, Vikings de Caen, SM Caen (Ligue 3 : SM Caen - AS Cannes ; U17 Nationaux), Hérouville Futsal, Caen Football Training</dd>
+      <dt>Références</dt><dd>SC Hérouville, Vikings de Caen, SM Caen (Ligue 3 : SM Caen contre AS Cannes ; U17 Nationaux), Hérouville Futsal, Caen Football Training</dd>
       <dt>Matériel</dt><dd>Sony A7 IV, Sony A6400, Sigma 70-200 f/2.8, Tamron 17-70 f/2.8</dd>
       <dt>Diffusion</dt><dd>Réseaux des clubs et partenaires, portfolio, Instagram <a href="https://www.instagram.com/gabrieltndr/" target="_blank" rel="noopener">@gabrieltndr</a></dd>
       <dt>Contact</dt><dd><a href="tel:+33659189721">06 59 18 97 21</a> · <a href="mailto:gabrieltondeur14@gmail.com">gabrieltondeur14@gmail.com</a></dd>
@@ -465,10 +465,10 @@ function show(t){cur=D[t]?t:'pro';
   D[cur].forEach(function(p,i){var a=document.createElement('a');a.href='img/'+cur+'/'+p[0]+'.jpg';
     var r=p[1]/p[2];
     if(r>1.2){a.className=(!bigDone&&i<4)?'big':'w';bigDone=true}else if(r<.9)a.className='t';
-    var im=new Image();im.loading='lazy';im.decoding='async';im.alt=label(cur)+' — photo '+(i+1);im.onload=function(){im.classList.add('ok')};im.src='img/'+cur+'/'+p[0]+'-s.jpg';
+    var im=new Image();im.loading='lazy';im.decoding='async';im.alt=label(cur)+', photo '+(i+1);im.onload=function(){im.classList.add('ok')};im.src='img/'+cur+'/'+p[0]+'-s.jpg';
     a.appendChild(im);if(p[3]){var x=document.createElement('span');x.className='ex';x.innerHTML='<b>'+esc(p[3][1])+'</b>'+esc([p[3][2],p[3][3],p[3][4],p[3][5]].filter(Boolean).join(' · '));a.appendChild(x)}a.onclick=function(e){e.preventDefault();lbOpen(i)};grid.appendChild(a)});
 }
-function lbOpen(i){idx=(i+D[cur].length)%D[cur].length;lbi.src='img/'+cur+'/'+D[cur][idx][0]+'.jpg';lbi.alt=label(cur)+' — photo '+(idx+1);lbc.textContent=label(cur)+' · '+(idx+1)+' / '+D[cur].length;var q=D[cur][idx][3];document.getElementById('ex2').innerHTML=q?'<b>'+esc(q[0])+' · '+esc(q[1])+'</b>'+esc([q[2],q[3],q[4],q[5]].filter(Boolean).join(' · ')):'';lb.classList.add('on');document.body.style.overflow='hidden'}
+function lbOpen(i){idx=(i+D[cur].length)%D[cur].length;lbi.src='img/'+cur+'/'+D[cur][idx][0]+'.jpg';lbi.alt=label(cur)+', photo '+(idx+1);lbc.textContent=label(cur)+' · '+(idx+1)+' / '+D[cur].length;var q=D[cur][idx][3];document.getElementById('ex2').innerHTML=q?'<b>'+esc(q[0])+' · '+esc(q[1])+'</b>'+esc([q[2],q[3],q[4],q[5]].filter(Boolean).join(' · ')):'';lb.classList.add('on');document.body.style.overflow='hidden'}
 function lbClose(){lb.classList.remove('on');document.body.style.overflow=''}
 lb.querySelector('.x').onclick=close;lb.querySelector('.p').onclick=function(){lbOpen(idx-1)};lb.querySelector('.n').onclick=function(){lbOpen(idx+1)};
 lb.onclick=function(e){if(e.target==lb)lbClose()};
@@ -489,14 +489,14 @@ form.querySelectorAll('[data-via]').forEach(function(b){b.addEventListener('clic
 form.onsubmit=function(e){e.preventDefault();
   var miss=[].filter.call(form.querySelectorAll('[required]'),function(i){return !i.value.trim()});
   if(miss.length){miss[0].focus();okb.textContent='Merci d\'indiquer votre nom (ou club) et un moyen de vous répondre.';okb.classList.add('on');return}
-  var g=function(n){return form.elements[n].value.trim()||'—'};
-  var d=g('date');if(d!='—'){var p=d.split('-');d=p[2]+'/'+p[1]+'/'+p[0]}
+  var g=function(n){return form.elements[n].value.trim()||'non précisé'};
+  var d=g('date');if(d!='non précisé'){var p=d.split('-');d=p[2]+'/'+p[1]+'/'+p[0]}
   var body='Bonjour Gabriel,\n\nNom / club : '+g('nom')+'\nContact : '+g('contact')+'\nSport : '+g('sport')+'\nBesoin : '+g('besoin')+'\nDate : '+d+'\nLieu : '+g('lieu')+(form.elements.msg.value.trim()?'\n\n'+form.elements.msg.value.trim():'');
   if(via=='wa'){var a=document.createElement('a');a.href='https://wa.me/33659189721?text='+encodeURIComponent(body);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}
-  else{location.href='mailto:gabrieltondeur14@gmail.com?subject='+encodeURIComponent('Demande photo — '+g('nom'))+'&body='+encodeURIComponent(body)}
-  if(via=='wa'){okb.textContent='Votre demande est prête dans WhatsApp : il ne reste qu\'à appuyer sur « Envoyer ». Je vous réponds rapidement.'}else{var gm='https://mail.google.com/mail/?view=cm&fs=1&to=gabrieltondeur14@gmail.com&su='+encodeURIComponent('Demande photo — '+g('nom'))+'&body='+encodeURIComponent(body);okb.innerHTML='Votre messagerie s\'ouvre avec la demande prête. Rien ne s\'est ouvert ? <a href="'+gm+'" target="_blank" rel="noopener" style="color:var(--acc);text-decoration:underline">Envoyer via Gmail</a> ou écrivez à <a href="mailto:gabrieltondeur14@gmail.com" style="text-decoration:underline">gabrieltondeur14@gmail.com</a>.'}okb.classList.add('on')};
+  else{location.href='mailto:gabrieltondeur14@gmail.com?subject='+encodeURIComponent('Demande photo : '+g('nom'))+'&body='+encodeURIComponent(body)}
+  if(via=='wa'){okb.textContent='Votre demande est prête dans WhatsApp : il ne reste qu\'à appuyer sur « Envoyer ». Je vous réponds rapidement.'}else{var gm='https://mail.google.com/mail/?view=cm&fs=1&to=gabrieltondeur14@gmail.com&su='+encodeURIComponent('Demande photo : '+g('nom'))+'&body='+encodeURIComponent(body);okb.innerHTML='Votre messagerie s\'ouvre avec la demande prête. Rien ne s\'est ouvert ? <a href="'+gm+'" target="_blank" rel="noopener" style="color:var(--acc);text-decoration:underline">Envoyer via Gmail</a> ou écrivez à <a href="mailto:gabrieltondeur14@gmail.com" style="text-decoration:underline">gabrieltondeur14@gmail.com</a>.'}okb.classList.add('on')};
 document.getElementById('copy').onclick=function(){
-  var t='Nom : Gabriel Tondeur\nFonction : Photographe sport\nStructure : SC Hérouville (responsable communication & événementiel)\nVille : Caen (14), Normandie\nDisciplines : football, futsal, handball\nRéférences : SC Hérouville, Vikings de Caen, SM Caen (Ligue 3 : SM Caen - AS Cannes ; U17 Nationaux), Hérouville Futsal, Caen Football Training\nMatériel : Sony A7 IV, Sony A6400, Sigma 70-200 f/2.8, Tamron 17-70 f/2.8\nTéléphone : 06 59 18 97 21\nE-mail : gabrieltondeur14@gmail.com\nInstagram : @gabrieltndr\nPortfolio : https://gabrieltndr.github.io/photo/';
+  var t='Nom : Gabriel Tondeur\nFonction : Photographe sport\nStructure : SC Hérouville (responsable communication & événementiel)\nVille : Caen (14), Normandie\nDisciplines : football, futsal, handball\nRéférences : SC Hérouville, Vikings de Caen, SM Caen (Ligue 3 : SM Caen contre AS Cannes ; U17 Nationaux), Hérouville Futsal, Caen Football Training\nMatériel : Sony A7 IV, Sony A6400, Sigma 70-200 f/2.8, Tamron 17-70 f/2.8\nTéléphone : 06 59 18 97 21\nE-mail : gabrieltondeur14@gmail.com\nInstagram : @gabrieltndr\nPortfolio : https://gabrieltndr.github.io/photo/';
   var done=function(){document.getElementById('copied').textContent='Informations copiées ✓'};
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fallback()})}else fallback();
   function fallback(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){}ta.remove()}
