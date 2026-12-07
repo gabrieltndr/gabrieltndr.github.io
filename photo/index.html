@@ -280,6 +280,18 @@ nav .right{display:flex;align-items:center}
  .hero h1{font-size:15.5vw}
 }
 #prestations article p.hook{color:var(--acc);font-weight:600;margin-top:10px}
+.hero .cta{flex-wrap:wrap}
+.ig{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.ig a{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:var(--panel)}
+.ig img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ig a:hover img{transform:scale(1.04)}
+.ig span{position:absolute;left:0;right:0;bottom:0;padding:50px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:.85rem;color:#D7D3C8}
+.ig b{display:block;font-weight:600;color:#fff;font-size:.95rem;margin-bottom:2px}
+.igmore{margin-top:22px}
+.about .kit{margin-top:22px;color:var(--mut)}.about .kit b{color:var(--txt)}
+.contact .intro{color:var(--mut);margin:18px 0 6px;max-width:420px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+@media(max-width:860px){.ig{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -297,40 +309,27 @@ nav .right{display:flex;align-items:center}
 
 <header class="hero" id="top">
   <img src="img/hero.jpg" alt="Action de handball, Vikings de Caen" fetchpriority="high">
-  <span class="side">Portfolio · Saison 2026/2027</span>
   <div class="wrap">
-    <p class="lbl acc">Basé à Caen · Normandie</p>
+    <p class="lbl acc">Basé à Caen, en Normandie</p>
     <h1 class="h">Photographe<br>sport</h1>
     <div class="row">
-      <p>Football, handball, futsal. Je couvre les matchs, les coulisses et les événements des clubs normands, et je livre des images prêtes pour les réseaux et les partenaires.</p>
-      <div class="cta"><a href="#contact" class="btn" data-b="">Réserver une date →</a><a href="#portfolio" class="btn o">Voir le portfolio</a></div>
+      <p>Football, handball, futsal. Je photographie les matchs, les coulisses et les événements des clubs normands, et je livre des images prêtes pour les réseaux et les partenaires.</p>
+      <div class="cta"><a href="#portfolio" class="btn">Voir le travail de Gabriel</a><a href="#contact" class="btn o" data-b="">Travailler avec Gabriel</a><a href="#accreditation" class="btn o">Confirmer l'accréditation de Gabriel</a></div>
     </div>
   </div>
 </header>
 
-<div class="stats">
-  <div><b>5 000+</b><span>photos retouchées</span></div>
-  <div><b>5</b><span>clubs suivis en saison</span></div>
-  <div><b>+1 M</b><span>de vues en 30 jours sur les réseaux du SCH</span></div>
-  <div><b>3</b><span>saisons au bord des terrains</span></div>
-</div>
-
-
-<section id="vous"><div class="wrap">
-  <div class="head rv"><h2 class="h">Vous <span class="acc">êtes…</span></h2><p>Allez directement à ce qui vous concerne.</p></div>
-  <div class="who rv">
-    <a href="#accreditation"><span class="lbl">Presse · organisateur</span><b>Attaché·e de presse</b><p>Ma fiche d'accréditation est prête : identité, références, matériel, contact. À copier ou à télécharger en PDF.</p><span class="go">Voir la fiche →</span></a>
-    <a href="#contact" data-b="Couverture de match" data-s="Football"><span class="lbl">Club</span><b>Responsable com'</b><p>Matchs, événements et stratégie de communication : je suis moi-même responsable com d'un club, je sais ce qui marche sur vos réseaux.</p><span class="go">Demander un devis →</span></a>
-    <a href="#contact" data-b="Photos joueur / portrait"><span class="lbl">Joueur · agent</span><b>Joueur·se ou agent</b><p>Un match entier centré sur vous : actions et portraits pour votre profil, vos réseaux ou votre dossier de recrutement.</p><span class="go">Réserver un shooting →</span></a>
-    <a href="#contact" data-b="Événement / tournoi"><span class="lbl">Club · organisation</span><b>Événement</b><p>Tournois, galas, activations partenaires : l'ambiance, les temps forts et vos sponsors en image.</p><span class="go">Parler de mon événement →</span></a>
-  </div>
-</div></section>
-
 <section id="portfolio"><div class="wrap">
-  <div class="head rv"><h2 class="h">Portfolio</h2><p>Une sélection resserrée, sport par sport. Survolez une photo pour voir ses réglages, cliquez pour l'ouvrir en grand.</p></div>
+  <div class="head rv"><h2 class="h">Portfolio</h2><p>Une sélection resserrée, sport par sport. Cliquez sur une photo pour l'ouvrir en grand et voir ses réglages.</p></div>
   <div class="tabs" role="tablist" id="tabs"></div>
   <div class="grid" id="grid" role="tabpanel"></div>
-  <div class="band rv"><p>Des images comme celles-ci pour votre club ?</p><div><a href="#contact" class="btn" data-b="Couverture de match">Demander un devis</a><a href="https://wa.me/33659189721?text=Bonjour%20Gabriel%2C%20j%27ai%20vu%20ton%20portfolio%20et%20j%27aimerais%20un%20devis%20photo." class="btn o" target="_blank" rel="noopener">Écrire sur WhatsApp</a></div></div>
+  <div class="band rv"><p>Des images comme celles-ci pour votre club ?</p><div><a href="#contact" class="btn" data-b="Couverture de match">Travailler avec Gabriel</a></div></div>
+</div></section>
+
+<section id="instagram"><div class="wrap">
+  <div class="head rv"><h2 class="h">Derniers <span class="acc">posts</span></h2><p>Mes publications récentes sur Instagram.</p></div>
+  <div class="ig rv"><a href="https://www.instagram.com/p/DghXEEGjvnK/" target="_blank" rel="noopener"><img src="img/pro/01-s.jpg" alt="Photo du match SM Caen contre AS Cannes" loading="lazy"><span><b>SM Caen contre AS Cannes</b>Ligue 3, 4 décembre</span></a><a href="https://www.instagram.com/p/Dfg2nZ7jvz6/" target="_blank" rel="noopener"><img src="img/futsal/01-s.jpg" alt="Photo de futsal, Hérouville Futsal" loading="lazy"><span><b>Hérouville Futsal contre Sporting Paris</b>3 à 3, 8 novembre</span></a><a href="https://www.instagram.com/p/DfNOBYrDl7e/" target="_blank" rel="noopener"><img src="img/sch/01-s.jpg" alt="Photo du SC Hérouville" loading="lazy"><span><b>SC Hérouville contre FC Flers</b>Victoire 5 à 3, 1er novembre</span></a><a href="https://www.instagram.com/p/Df7Se6Zjkgl/" target="_blank" rel="noopener"><img src="img/football/01-s.jpg" alt="Photo de football amateur" loading="lazy"><span><b>Unposted</b>Les photos jamais publiées, 19 novembre</span></a></div>
+  <p class="igmore rv"><a href="https://www.instagram.com/gabrieltndr/" target="_blank" rel="noopener" class="btn o">Voir tout sur Instagram</a></p>
 </div></section>
 
 <section id="apropos"><div class="wrap about">
@@ -339,49 +338,35 @@ nav .right{display:flex;align-items:center}
     <p class="lbl">À propos</p>
     <h2 class="h">Gabriel <span class="acc">Tondeur</span></h2>
     <p>Je suis responsable communication et événementiel du <span class="mark">Sporting Club Hérouville</span>, le club de foot qui compte le plus de licenciés en Normandie.</p>
-    <p>La photo est au cœur de mon travail : je sais ce qu'un club attend d'une image, parce que c'est moi qui la publie ensuite. Je ne livre pas seulement des photos, je livre des contenus qui servent la communication du club et de ses partenaires.</p>
-    <ul>
-      <li><b>Photo &amp; vidéo</b>Lightroom, Photoshop, Premiere Pro, CapCut</li>
-      <li><b>Communication</b>Réseaux sociaux, partenaires, événements</li>
-      <li><b>Formation</b>Master Événementiel du sport, Win Sport School</li>
-      <li><b>Zone</b>Caen, Calvados et toute la Normandie</li>
-    </ul>
-    <div class="gear" id="materiel">
-      <h3 class="lbl">Matériel</h3>
-      <div><span class="lbl">Boîtier principal</span><b>Sony A7 IV</b><p>Plein format 33 Mpx, à l'aise en gymnase.</p></div>
-      <div><span class="lbl">Second boîtier</span><b>Sony A6400</b><p>APS-C, léger, pour les coulisses.</p></div>
-      <div><span class="lbl">Téléobjectif</span><b>Sigma 70-200 f/2.8</b><p>Les duels, les tirs, les arrêts.</p></div>
-      <div><span class="lbl">Zoom polyvalent</span><b>Tamron 17-70 f/2.8</b><p>Vestiaires, célébrations, portraits.</p></div>
-    </div>
+    <p>Je sais ce qu'un club attend d'une photo, parce que c'est moi qui la publie ensuite. Mes images sont pensées pour vivre sur les réseaux du club et chez ses partenaires.</p>
+    <p class="kit" id="materiel"><b>Mon matériel :</b> Sony A7 IV en boîtier principal, Sony A6400 en second boîtier, Sigma 70-200 f/2.8 et Tamron 17-70 f/2.8.</p>
   </div>
 </div></section>
 
 <section id="clubs"><div class="wrap">
   <div class="head rv"><h2 class="h">Ils m'ont fait <span class="acc">confiance</span></h2><p>Les clubs que je photographie en saison.</p></div>
   <div class="clubs rv">
-    <div><img class="lg" src="img/logos/sch.png" alt="Logo SC Hérouville" loading="lazy" onerror="this.remove()"><b>SC Hérouville</b><span>Football · seniors, jeunes, événements</span></div>
+    <div><img class="lg" src="img/logos/smcaen.png" alt="Logo SM Caen" loading="lazy" onerror="this.remove()"><b>SM Caen</b><span>Ligue 3 et U17 Nationaux</span></div>
+    <div><img class="lg" src="img/logos/sch.png" alt="Logo SC Hérouville" loading="lazy" onerror="this.remove()"><b>SC Hérouville</b><span>Football</span></div>
     <div><img class="lg" src="img/logos/vikings.png" alt="Logo Vikings de Caen" loading="lazy" onerror="this.remove()"><b>Vikings de Caen</b><span>Handball</span></div>
-    <div><img class="lg" src="img/logos/smcaen.png" alt="Logo SM Caen" loading="lazy" onerror="this.remove()"><b>SM Caen</b><span>Football · U17 Nationaux</span></div>
     <div><img class="lg" src="img/logos/herouville-futsal.png" alt="Logo Hérouville Futsal" loading="lazy" onerror="this.remove()"><b>Hérouville Futsal</b><span>Futsal</span></div>
     <div><img class="lg" src="img/logos/cft.png" alt="Logo Caen Football Training" loading="lazy" onerror="this.remove()"><b>Caen Football Training</b><span>Futsal</span></div>
   </div>
-  <div class="inuse rv"><h3 class="lbl">En situation</h3><p>Mes images ne restent pas dans un disque dur : elles sont publiées, imprimées et partagées par les clubs.</p></div>
   <div class="proof rv">
-    <figure><img src="../assets/partenaire-maillots.jpg" alt="Présentation des maillots avec un partenaire" loading="lazy"><figcaption><b>Présentation maillots</b>Shooting partenaire · SC Hérouville</figcaption></figure>
-    <figure><img src="../assets/lamine-poster.jpg" alt="Contenu vidéo de la Lamine Futsal Cup" loading="lazy"><figcaption><b>Lamine Futsal Cup</b>1 000+ visiteurs · +1 M d'impressions</figcaption></figure>
-    <figure><img src="../assets/herouvillais-ep3-poster.jpg" alt="Série vidéo Les Hérouvillais, épisode 3" loading="lazy"><figcaption><b>Les Hérouvillais</b>Série vidéo · YouTube du club</figcaption></figure>
-    <figure><img src="../assets/partenaire-visuel.jpg" alt="Visuel partenaire réalisé pour le club" loading="lazy"><figcaption><b>Visuel partenaire</b>Publication sponsor · réseaux du SCH</figcaption></figure>
+    <figure><img src="../assets/partenaire-maillots.jpg" alt="Présentation des maillots avec un partenaire" loading="lazy"><figcaption><b>Présentation maillots</b>Shooting partenaire pour le SC Hérouville</figcaption></figure>
+    <figure><img src="../assets/lamine-poster.jpg" alt="Contenu vidéo de la Lamine Futsal Cup" loading="lazy"><figcaption><b>Lamine Futsal Cup</b>Plus de 1 000 visiteurs et 1 M d'impressions</figcaption></figure>
+    <figure><img src="../assets/herouvillais-ep3-poster.jpg" alt="Série vidéo Les Hérouvillais, épisode 3" loading="lazy"><figcaption><b>Les Hérouvillais</b>Série vidéo sur la chaîne YouTube du club</figcaption></figure>
+    <figure><img src="../assets/partenaire-visuel.jpg" alt="Visuel partenaire réalisé pour le club" loading="lazy"><figcaption><b>Visuel partenaire</b>Publication sponsor sur les réseaux du SCH</figcaption></figure>
   </div>
 </div></section>
 
 <section id="prestations"><div class="wrap">
-  <div class="head rv"><h2 class="h">Prestations</h2><p>Pour les clubs, les joueurs et les organisateurs d'événements.</p></div>
+  <div class="head rv"><h2 class="h">Prestations</h2><p>Tarifs sur devis. Dites-moi la date, le lieu et le format, je vous réponds avec une proposition. Les déplacements hors Caen sont ajoutés au devis.</p></div>
   <div class="svc rv">
-    <article data-b="Couverture de match" tabindex="0" role="link"><span class="n">01</span><h3>Couverture de match</h3><p>Pour les clubs : avant-match, action, émotions, vestiaire. Une sélection retouchée, livrée sous 48 h.</p><p class="hook">Votre saison immortalisée pour moins de 25 € par joueur.</p><span class="go">Demander un devis →</span></article>
-    <article data-b="Photos joueur / portrait" tabindex="0" role="link"><span class="n">02</span><h3>Couverture d'un joueur</h3><p>Tout un match centré sur un joueur : ses actions, ses duels, ses émotions et quelques portraits. Idéal pour un profil ou un dossier de recrutement.</p><span class="go">Demander un devis →</span></article>
-    <article data-b="Événement / tournoi" tabindex="0" role="link"><span class="n">03</span><h3>Événement de club</h3><p>Tournoi, gala, fête du club, remise de trophées : l'ambiance et les temps forts de la journée.</p><span class="go">Demander un devis →</span></article>
-    <article data-b="Stratégie de communication" tabindex="0" role="link"><span class="n">04</span><h3>Stratégie de communication</h3><p>Conseil pour un événement ou pour tout le club : audit, plan, calendrier, partenaires. Par un responsable com de club en poste.</p><span class="go">Demander un devis →</span></article>
-    <article class="note"><span class="n">Tarifs</span><h3>Sur devis</h3><p>Chaque club a ses besoins. Dites-moi la date, le lieu et le format : je vous réponds avec une proposition adaptée. Transport et hébergement éventuels sont ajoutés au devis.</p><a href="#contact" class="btn" data-b="">Demander mon devis</a></article>
+    <article data-b="Couverture de match" tabindex="0" role="link"><h3>Couverture de match</h3><p>Avant-match, action, émotions, vestiaire. Une sélection retouchée livrée sous 48 h. Votre saison immortalisée pour moins de 25 € par joueur.</p></article>
+    <article data-b="Photos joueur / portrait" tabindex="0" role="link"><h3>Couverture d'un joueur</h3><p>Tout un match centré sur un joueur, avec quelques portraits. Idéal pour un profil ou un dossier de recrutement.</p></article>
+    <article data-b="Événement / tournoi" tabindex="0" role="link"><h3>Événement de club</h3><p>Tournoi, gala, fête du club, remise de trophées : l'ambiance et les temps forts de la journée.</p></article>
+    <article data-b="Stratégie de communication" tabindex="0" role="link"><h3>Stratégie de communication</h3><p>Conseil pour un événement ou pour tout le club, par un responsable com de club en poste.</p></article>
   </div>
 </div></section>
 
@@ -390,37 +375,34 @@ nav .right{display:flex;align-items:center}
   <div class="acr rv">
     <div class="box"><dl>
       <dt>Nom</dt><dd>Gabriel Tondeur</dd>
-      <dt>Fonction</dt><dd>Photographe sport · responsable communication &amp; événementiel du SC Hérouville</dd>
+      <dt>Fonction</dt><dd>Photographe sport, responsable communication et événementiel du SC Hérouville</dd>
       <dt>Basé à</dt><dd>Caen (14), Normandie</dd>
       <dt>Disciplines</dt><dd>Football, futsal, handball</dd>
       <dt>Références</dt><dd>SC Hérouville, Vikings de Caen, SM Caen (Ligue 3 : SM Caen contre AS Cannes ; U17 Nationaux), Hérouville Futsal, Caen Football Training</dd>
       <dt>Matériel</dt><dd>Sony A7 IV, Sony A6400, Sigma 70-200 f/2.8, Tamron 17-70 f/2.8</dd>
       <dt>Diffusion</dt><dd>Réseaux des clubs et partenaires, portfolio, Instagram <a href="https://www.instagram.com/gabrieltndr/" target="_blank" rel="noopener">@gabrieltndr</a></dd>
-      <dt>Contact</dt><dd><a href="tel:+33659189721">06 59 18 97 21</a> · <a href="mailto:gabrieltondeur14@gmail.com">gabrieltondeur14@gmail.com</a></dd>
+      <dt>Contact</dt><dd><a href="tel:+33659189721">06 59 18 97 21</a>, <a href="mailto:gabrieltondeur14@gmail.com">gabrieltondeur14@gmail.com</a></dd>
     </dl></div>
     <div class="side2">
-      <b>Valider mon accréditation</b>
-      <p>Téléchargez ma fiche pour votre dossier, ou copiez mes informations pour les coller dans votre formulaire d'accréditation.</p>
-      <a class="btn" href="fiche-accreditation.pdf" download>Télécharger la fiche (PDF)</a>
+      <b>Confirmer l'accréditation de Gabriel</b>
+      <p>Téléchargez ma fiche ou copiez mes informations pour votre formulaire, puis confirmez-moi l'accréditation en un message.</p>
+      <a class="btn" href="#contact" data-b="Accréditation (match / événement)">Confirmer l'accréditation de Gabriel</a>
+      <a class="btn l" href="fiche-accreditation.pdf" download>Télécharger la fiche (PDF)</a>
       <button class="btn l" type="button" id="copy">Copier mes informations</button>
-      <a class="btn l" href="#contact" data-b="Accréditation (match / événement)">Me confirmer une accréditation</a>
       <span class="copied" id="copied" role="status"></span>
     </div>
   </div>
 </div></section>
 
-<section id="contact"><div class="wrap"><h3 class="lbl stepsl">Comment ça marche</h3><div class="steps rv mini">
-    <div><span class="n">01</span><b>Vous me contactez</b><p>Date, lieu, sport et ce dont vous avez besoin : le formulaire ci-dessous ou un message WhatsApp suffit.</p></div>
-    <div><span class="n">02</span><b>Je vous fais une proposition</b><p>Une offre claire, adaptée à votre événement et à votre budget. Vous validez, la date est réservée.</p></div>
-    <div><span class="n">03</span><b>Je couvre, vous publiez</b><p>Je suis au bord du terrain le jour J, puis je vous livre une sélection retouchée, prête pour vos réseaux et vos partenaires.</p></div>
-  </div></div><div class="wrap contact">
+<section id="contact"><div class="wrap contact">
   <div class="rv">
     <p class="lbl acc">Contact</p>
-    <h2 class="h">Un match,<br>un projet ?</h2>
+    <h2 class="h">Travailler<br>avec Gabriel</h2>
+    <p class="intro">Un match, un événement, une accréditation : remplissez le formulaire, je vous réponds rapidement. Devis gratuit et sans engagement.</p>
     <div class="links">
-      <a href="https://wa.me/33659189721" target="_blank" rel="noopener">WhatsApp <span>06 59 18 97 21 →</span></a>
-      <a href="https://www.instagram.com/gabrieltndr/" target="_blank" rel="noopener">Instagram <span>@gabrieltndr →</span></a>
-      <a href="mailto:gabrieltondeur14@gmail.com">E-mail <span>gabrieltondeur14@gmail.com →</span></a>
+      <a href="https://wa.me/33659189721" target="_blank" rel="noopener">WhatsApp <span>06 59 18 97 21</span></a>
+      <a href="https://www.instagram.com/gabrieltndr/" target="_blank" rel="noopener">Instagram <span>@gabrieltndr</span></a>
+      <a href="mailto:gabrieltondeur14@gmail.com">E-mail <span>gabrieltondeur14@gmail.com</span></a>
     </div>
   </div>
   <form id="f" class="rv" novalidate>
@@ -431,25 +413,25 @@ nav .right{display:flex;align-items:center}
     <label>Besoin<select name="besoin"><option value="Couverture de match">Couverture de match</option><option value="Photos joueur / portrait">Couverture d'un joueur</option><option value="Événement / tournoi">Événement de club</option><option value="Stratégie de communication">Stratégie de communication</option><option value="Accréditation (match / événement)">Accréditation (match / événement)</option><option value="Autre">Autre</option></select></label>
     <label>Lieu<input name="lieu" placeholder="Ville, stade, salle"></label>
     <label class="f">Message<textarea name="msg" placeholder="Quelques mots sur votre projet (facultatif)"></textarea></label>
-    <div class="sendrow"><button class="btn wa" type="submit" data-via="wa">Envoyer par WhatsApp →</button><button class="btn o" type="submit" data-via="mail">Envoyer par e-mail</button></div>
-    <div class="reassure"><span>Sans engagement</span><span>Devis gratuit</span><span>Basé à Caen, déplacements en Normandie</span></div>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="sendrow"><button class="btn" type="submit" data-via="mail">Envoyer ma demande</button><button class="btn wa" type="submit" data-via="wa">Envoyer par WhatsApp</button></div>
     <div class="okmsg" id="ok" role="status"></div>
   </form>
 </div></section>
 
-<footer><div class="wrap"><span>© Gabriel Tondeur · Photographe sport · Caen, Normandie · <a href="mentions-legales.html" style="text-decoration:underline">Mentions légales</a></span><a href="../">Mon profil communication &amp; événementiel →</a></div></footer>
+<footer><div class="wrap"><span>© Gabriel Tondeur, photographe sport à Caen. <a href="mentions-legales.html" style="text-decoration:underline">Mentions légales</a></span><a href="../">Mon profil communication et événementiel</a></div></footer>
 
 <a class="fab" id="fab" href="https://wa.me/33659189721?text=Bonjour%20Gabriel%2C%20j%27aimerais%20un%20devis%20photo." target="_blank" rel="noopener" aria-label="Me contacter sur WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
-<div class="mbar" id="mbar"><a href="#contact" class="btn" data-b="">Réserver une date</a><a href="https://wa.me/33659189721?text=Bonjour%20Gabriel%2C%20j%27aimerais%20un%20devis%20photo." class="btn wa" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a></div>
+<div class="mbar" id="mbar"><a href="#contact" class="btn" data-b="">Travailler avec Gabriel</a><a href="https://wa.me/33659189721?text=Bonjour%20Gabriel%2C%20j%27aimerais%20un%20devis%20photo." class="btn wa" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a></div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo en grand">
   <img alt="">
   <button class="x" aria-label="Fermer">✕</button>
-  <button class="p" aria-label="Photo précédente">←</button>
-  <button class="n" aria-label="Photo suivante">→</button>
+  <button class="p" aria-label="Photo précédente">‹</button>
+  <button class="n" aria-label="Photo suivante">›</button>
   <div class="c lbl"></div>
   <div class="ex2" id="ex2"></div>
-  <a href="#contact" class="btn lbcta" id="lbcta">Je veux ce type de photos →</a>
+  <a href="#contact" class="btn lbcta" id="lbcta">Travailler avec Gabriel</a>
 </div>
 
 <script>
@@ -466,9 +448,9 @@ function show(t){cur=D[t]?t:'pro';
     var r=p[1]/p[2];
     if(r>1.2){a.className=(!bigDone&&i<4)?'big':'w';bigDone=true}else if(r<.9)a.className='t';
     var im=new Image();im.loading='lazy';im.decoding='async';im.alt=label(cur)+', photo '+(i+1);im.onload=function(){im.classList.add('ok')};im.src='img/'+cur+'/'+p[0]+'-s.jpg';
-    a.appendChild(im);if(p[3]){var x=document.createElement('span');x.className='ex';x.innerHTML='<b>'+esc(p[3][1])+'</b>'+esc([p[3][2],p[3][3],p[3][4],p[3][5]].filter(Boolean).join(' · '));a.appendChild(x)}a.onclick=function(e){e.preventDefault();lbOpen(i)};grid.appendChild(a)});
+    a.appendChild(im);if(p[3]){var x=document.createElement('span');x.className='ex';x.innerHTML='<b>'+esc(p[3][1])+'</b>'+esc([p[3][2],p[3][3],p[3][4],p[3][5]].filter(Boolean).join(', '));a.appendChild(x)}a.onclick=function(e){e.preventDefault();lbOpen(i)};grid.appendChild(a)});
 }
-function lbOpen(i){idx=(i+D[cur].length)%D[cur].length;lbi.src='img/'+cur+'/'+D[cur][idx][0]+'.jpg';lbi.alt=label(cur)+', photo '+(idx+1);lbc.textContent=label(cur)+' · '+(idx+1)+' / '+D[cur].length;var q=D[cur][idx][3];document.getElementById('ex2').innerHTML=q?'<b>'+esc(q[0])+' · '+esc(q[1])+'</b>'+esc([q[2],q[3],q[4],q[5]].filter(Boolean).join(' · ')):'';lb.classList.add('on');document.body.style.overflow='hidden'}
+function lbOpen(i){idx=(i+D[cur].length)%D[cur].length;lbi.src='img/'+cur+'/'+D[cur][idx][0]+'.jpg';lbi.alt=label(cur)+', photo '+(idx+1);lbc.textContent=label(cur)+', '+(idx+1)+' / '+D[cur].length;var q=D[cur][idx][3];document.getElementById('ex2').innerHTML=q?'<b>'+esc(q[0])+', '+esc(q[1])+'</b>'+esc([q[2],q[3],q[4],q[5]].filter(Boolean).join(', ')):'';lb.classList.add('on');document.body.style.overflow='hidden'}
 function lbClose(){lb.classList.remove('on');document.body.style.overflow=''}
 lb.querySelector('.x').onclick=close;lb.querySelector('.p').onclick=function(){lbOpen(idx-1)};lb.querySelector('.n').onclick=function(){lbOpen(idx+1)};
 lb.onclick=function(e){if(e.target==lb)lbClose()};
@@ -492,9 +474,14 @@ form.onsubmit=function(e){e.preventDefault();
   var g=function(n){return form.elements[n].value.trim()||'non précisé'};
   var d=g('date');if(d!='non précisé'){var p=d.split('-');d=p[2]+'/'+p[1]+'/'+p[0]}
   var body='Bonjour Gabriel,\n\nNom / club : '+g('nom')+'\nContact : '+g('contact')+'\nSport : '+g('sport')+'\nBesoin : '+g('besoin')+'\nDate : '+d+'\nLieu : '+g('lieu')+(form.elements.msg.value.trim()?'\n\n'+form.elements.msg.value.trim():'');
-  if(via=='wa'){var a=document.createElement('a');a.href='https://wa.me/33659189721?text='+encodeURIComponent(body);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}
-  else{location.href='mailto:gabrieltondeur14@gmail.com?subject='+encodeURIComponent('Demande photo : '+g('nom'))+'&body='+encodeURIComponent(body)}
-  if(via=='wa'){okb.textContent='Votre demande est prête dans WhatsApp : il ne reste qu\'à appuyer sur « Envoyer ». Je vous réponds rapidement.'}else{var gm='https://mail.google.com/mail/?view=cm&fs=1&to=gabrieltondeur14@gmail.com&su='+encodeURIComponent('Demande photo : '+g('nom'))+'&body='+encodeURIComponent(body);okb.innerHTML='Votre messagerie s\'ouvre avec la demande prête. Rien ne s\'est ouvert ? <a href="'+gm+'" target="_blank" rel="noopener" style="color:var(--acc);text-decoration:underline">Envoyer via Gmail</a> ou écrivez à <a href="mailto:gabrieltondeur14@gmail.com" style="text-decoration:underline">gabrieltondeur14@gmail.com</a>.'}okb.classList.add('on')};
+  if(via=='wa'){var a=document.createElement('a');a.href='https://wa.me/33659189721?text='+encodeURIComponent(body);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();okb.textContent='Votre demande est prête dans WhatsApp : il ne reste qu\'à appuyer sur « Envoyer ».';okb.classList.add('on');return}
+  if(form.elements._honey.value)return;
+  var bt=form.querySelector('[data-via=mail]');bt.disabled=true;okb.textContent='Envoi en cours…';okb.classList.add('on');
+  var data={_subject:'Demande photo : '+g('nom'),_template:'table',_captcha:'false','Nom / club':g('nom'),'Contact':g('contact'),'Sport':g('sport'),'Besoin':g('besoin'),'Date':d,'Lieu':g('lieu'),'Message':form.elements.msg.value.trim()||'non précisé'};
+  if(/@/.test(g('contact')))data._replyto=g('contact');
+  fetch('https://formsubmit.co/ajax/gabrieltondeur14@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+  .then(function(r){return r.json()}).then(function(j){if(String(j.success)!='true')throw 0;okb.textContent='Merci, votre demande est bien envoyée. Je vous réponds rapidement.';form.reset()})
+  .catch(function(){okb.textContent='L\'envoi n\'a pas fonctionné. Écrivez-moi directement à gabrieltondeur14@gmail.com ou sur WhatsApp au 06 59 18 97 21.'}).then(function(){bt.disabled=false})};
 document.getElementById('copy').onclick=function(){
   var t='Nom : Gabriel Tondeur\nFonction : Photographe sport\nStructure : SC Hérouville (responsable communication & événementiel)\nVille : Caen (14), Normandie\nDisciplines : football, futsal, handball\nRéférences : SC Hérouville, Vikings de Caen, SM Caen (Ligue 3 : SM Caen contre AS Cannes ; U17 Nationaux), Hérouville Futsal, Caen Football Training\nMatériel : Sony A7 IV, Sony A6400, Sigma 70-200 f/2.8, Tamron 17-70 f/2.8\nTéléphone : 06 59 18 97 21\nE-mail : gabrieltondeur14@gmail.com\nInstagram : @gabrieltndr\nPortfolio : https://gabrieltndr.github.io/photo/';
   var done=function(){document.getElementById('copied').textContent='Informations copiées ✓'};
