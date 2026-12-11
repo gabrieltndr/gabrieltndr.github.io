@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Tondeur | Photographe sport, Caen</title>
+<meta name="description" content="Gabriel Tondeur, photographe sport basé à Caen. Football, handball, futsal : couverture de matchs, média days, événements et contenus pour les réseaux.">
+<meta property="og:title" content="Gabriel Tondeur | Photographe sport, Caen">
+<meta property="og:description" content="Couverture de matchs, média days, événements et contenus réseaux. Basé à Caen, Normandie.">
+<meta property="og:image" content="https://gabrieltndr.github.io/photo/img/hero.jpg">
+<meta property="og:url" content="https://gabrieltndr.github.io/photo/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gabrieltndr.github.io/photo/">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="fr" href="https://gabrieltndr.github.io/photo/">
+<link rel="alternate" hreflang="en" href="https://gabrieltndr.github.io/photo/en/">
+<link rel="preload" href="fonts/dynapuff.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"DynaPuff";src:url(fonts/dynapuff.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Baloo 2";src:url(fonts/baloo2.woff2) format("woff2");font-weight:400 800;font-display:swap}
+
+:root{--bg:#0D1077;--panel:#121690;--line:rgba(183,188,191,.22);--txt:#F2F3F4;--mut:#AEB3D9;--acc:#FFFFFF;--silver:#B7BCBF;--pad:clamp(18px,4vw,56px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:"Baloo 2",system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.h{font-family:"DynaPuff",system-ui,sans-serif;font-weight:700;line-height:1}
+.acc{color:var(--acc)}
+.mark{background:linear-gradient(transparent 62%,rgba(217,242,74,.85) 62%);color:var(--txt)}
+.lbl{font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--mut)}
+.wrap{max-width:1400px;margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(64px,9vw,120px) 0;border-top:1px solid var(--line)}
+.side{position:absolute;top:50%;writing-mode:vertical-rl;transform:translateY(-50%) rotate(180deg);font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--mut);left:10px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
+.head h2{font-size:clamp(3.4rem,8vw,7rem)}
+.head p{max-width:42ch;color:var(--mut)}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:60;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.solid{background:rgba(13,16,119,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{font-family:"DynaPuff",system-ui,sans-serif;font-size:1.25rem;font-weight:700}
+.logo span{color:var(--acc)}
+nav ul{display:flex;gap:28px;list-style:none}
+nav ul a{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);transition:color .2s}
+nav ul a:hover{color:var(--txt)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:#111;font-weight:600;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:14px 22px;transition:background .2s,color .2s}
+.btn:hover{background:var(--txt)}
+.btn.o{background:transparent;color:var(--txt);box-shadow:inset 0 0 0 1px var(--line)}
+.btn.o:hover{box-shadow:inset 0 0 0 1px var(--txt)}
+@media(max-width:900px){nav ul{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:max(100svh,560px);display:flex;align-items:flex-end;overflow:hidden;border:0;padding:0}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,16,119,.7) 0%,rgba(13,16,119,.35) 45%,rgba(13,16,119,0) 75%),linear-gradient(180deg,rgba(13,16,119,.55) 0%,rgba(13,16,119,0) 30%,rgba(13,16,119,.25) 55%,rgba(13,16,119,.95) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:110px;padding-bottom:clamp(32px,5vh,64px)}
+.hero h1{font-size:clamp(3.4rem,min(10.5vw,22vh),10rem);line-height:.86}
+.hero .row{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:24px;margin-top:22px}
+.hero p{max-width:44ch;font-size:clamp(1rem,1.3vw,1.15rem);color:#DDE0E2}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero .side{z-index:2;color:rgba(242,243,244,.7)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:28px var(--pad) 26px;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:"DynaPuff",system-ui,sans-serif;font-weight:700;font-size:clamp(2.03rem,3.9vw,3.28rem);line-height:1;color:var(--acc)}
+.stats span{color:var(--mut);font-size:.9rem}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+/* portfolio */
+.tabs{display:flex;gap:6px 30px;flex-wrap:wrap;margin-bottom:24px;border-bottom:1px solid var(--line)}
+.tabs button{font:inherit;background:none;border:0;color:var(--mut);cursor:pointer;padding:12px 0;font-family:"DynaPuff",system-ui,sans-serif;font-size:1.33rem;position:relative;transition:color .2s;font-weight:700}
+.tabs button:hover{color:var(--txt)}
+.tabs button[aria-selected=true]{color:var(--txt)}
+.tabs button[aria-selected=true]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,17vw,250px);grid-auto-flow:dense;gap:6px}
+.grid a{position:relative;overflow:hidden;background:var(--panel);cursor:zoom-in}
+.grid a.t{grid-row:span 2}
+.grid a.w{grid-column:span 2}
+.grid a.big{grid-column:span 2;grid-row:span 2}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .6s;opacity:0}
+.grid img.ok{opacity:1}
+.grid a:hover img{transform:scale(1.04)}
+.grid a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:34vw;gap:4px}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,80px);align-items:center}
+.about .ph{position:relative;aspect-ratio:4/5;overflow:hidden}
+.about .ph img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.about .ph .tag{position:absolute;left:0;bottom:0;background:var(--acc);color:#111;padding:8px 14px;font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.about h2{font-size:clamp(3.2rem,7vw,6rem);margin:14px 0 22px}
+.about p{color:#C9CDD0;max-width:56ch;margin-bottom:14px}
+.about ul{list-style:none;margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+.about li{padding-top:10px;border-top:1px solid var(--line);font-size:.92rem;color:var(--mut)}
+.about li b{display:block;color:var(--txt);font-weight:600}
+@media(max-width:860px){.about{grid-template-columns:1fr}.about ul{grid-template-columns:1fr}}
+
+/* clubs */
+.clubs{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.clubs div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 22px;min-height:150px;display:flex;flex-direction:column;justify-content:flex-start}
+.clubs .lg{height:84px;width:auto;max-width:130px;object-fit:contain;margin-bottom:22px;transition:transform .3s}.clubs div:hover .lg{transform:scale(1.06)}
+.clubs b{font-family:"DynaPuff",system-ui,sans-serif;font-weight:700;font-size:clamp(1.48rem,2.34vw,2.03rem);line-height:1}
+.clubs span{color:var(--mut);font-size:.85rem;margin-top:14px}
+@media(max-width:860px){.clubs{grid-template-columns:1fr 1fr}}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:6px}
+.svc article{background:var(--panel);padding:30px 28px 32px;position:relative;min-height:240px}
+.svc .n{font-family:"DynaPuff",system-ui,sans-serif;color:var(--acc);font-size:1.01rem;font-weight:700}
+.svc h3{font-family:"DynaPuff",system-ui,sans-serif;font-weight:700;font-size:1.79rem;line-height:1;margin:16px 0 12px}
+.svc p{color:var(--mut);font-size:.95rem}
+.svc .note{background:var(--acc);color:#111}
+.svc .note .n,.svc .note p{color:#111}
+@media(max-width:960px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.svc{grid-template-columns:1fr}}
+
+/* proof */
+.proof{display:grid;grid-template-columns:1.2fr .8fr .8fr 1.2fr;gap:6px;align-items:stretch}
+.proof figure{position:relative;overflow:hidden;background:var(--panel);min-height:360px}
+.proof img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.proof figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:.82rem;color:#E4E7E9}
+.proof figcaption b{display:block;font-family:"DynaPuff",system-ui,sans-serif;font-weight:700;font-size:1.17rem;color:var(--txt);}
+.bigstat{margin-top:6px;background:var(--panel);display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;padding:26px 28px}
+.bigstat b{font-family:"DynaPuff",system-ui,sans-serif;font-weight:700;font-size:clamp(2.34rem,4.68vw,3.9rem);line-height:1;color:var(--acc)}
+.bigstat p{color:#C9CDD0;max-width:60ch}
+@media(max-width:860px){.proof{grid-template-columns:1fr 1fr}.proof figure{min-height:300px}}
+
+/* gear */
+.gear{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.gear div{padding:26px 22px 8px 0;border-right:1px solid var(--line);margin-right:22px}
+.gear div:last-child{border-right:0}
+.gear .lbl{color:var(--acc)}
+.gear b{display:block;font-family:"DynaPuff",system-ui,sans-serif;font-weight:700;font-size:1.79rem;line-height:1;margin:10px 0}
+.gear p{color:var(--mut);font-size:.92rem}
+@media(max-width:860px){.gear{grid-template-columns:1fr 1fr}.gear div:nth-child(2){border-right:0}}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px)}
+.contact h2{font-size:clamp(3rem,6.2vw,5.8rem)}
+.links{margin-top:28px;display:grid;gap:6px}
+.links a{display:flex;justify-content:space-between;align-items:center;background:var(--panel);padding:18px 20px;transition:background .2s,color .2s}
+.links a span{color:var(--mut);font-size:.9rem}
+.links a:hover{background:var(--acc);color:#111}
+.links a:hover span{color:#111}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;align-content:start}
+form label{display:grid;gap:6px;font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+form .f{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:1rem;letter-spacing:0;text-transform:none;color:var(--txt);background:transparent;border:0;border-bottom:1px solid var(--line);padding:10px 0;border-radius:0;outline:none}
+select option{background:var(--bg)}
+input:focus,select:focus,textarea:focus{border-color:var(--acc)}
+textarea{min-height:110px;resize:vertical}
+form .btn{border:0;cursor:pointer;justify-self:start}
+form small{grid-column:1/-1;color:var(--mut)}
+@media(max-width:860px){.contact{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-size:.82rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(9,11,90,.97);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .25s}
+.lb.on{opacity:1;pointer-events:auto}
+.lb img{max-width:92vw;max-height:86vh;object-fit:contain}
+.lb button{position:absolute;background:none;border:0;color:var(--txt);font:700 2rem/1 "DynaPuff",sans-serif;cursor:pointer;padding:16px 18px}
+.lb button:hover{color:var(--acc)}
+.lb .x{top:6px;right:8px}
+.lb .p{left:4px;top:50%;transform:translateY(-50%)}
+.lb .n{right:4px;top:50%;transform:translateY(-50%)}
+.lb .c{position:absolute;bottom:16px;left:0;right:0;text-align:center}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:600px){.logo{font-size:1.3rem;white-space:nowrap}nav .btn{padding:10px 12px;font-size:.66rem;letter-spacing:.08em;white-space:nowrap}.lang{padding:8px 9px;margin-right:6px}.logo{font-size:1.15rem}.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tabs button{flex:none;font-size:1.45rem}.hero h1{font-size:17vw}}
+
+/* conversion */
+.svc article[data-b]{cursor:pointer;transition:background .25s,transform .25s}
+.svc article[data-b]:hover{background:#151A8F;transform:translateY(-2px)}
+.svc .go{display:inline-block;margin-top:18px;font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.svc .note .btn{margin-top:18px;background:#111;color:var(--acc)}
+.svc .note .btn:hover{background:#000;color:#fff}
+.band{margin-top:28px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 28px;background:var(--panel);padding:24px 28px;border-left:3px solid var(--acc)}
+.band p{font-family:"DynaPuff",system-ui,sans-serif;font-size:clamp(1.33rem,2.34vw,1.87rem);line-height:1;font-weight:700}
+.band div{display:flex;gap:10px;flex-wrap:wrap}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;counter-reset:s}
+.steps div{background:var(--panel);padding:28px;position:relative}
+.steps b{display:block;font-family:"DynaPuff",system-ui,sans-serif;font-weight:700;font-size:1.56rem;line-height:1;margin:14px 0 10px}
+.steps .n{font-family:"DynaPuff",system-ui,sans-serif;font-size:2.65rem;line-height:1;color:var(--acc);font-weight:700}
+.steps p{color:var(--mut);font-size:.95rem}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.reassure{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--mut);font-size:.85rem;margin-top:4px}
+.reassure span::before{content:"✓ ";color:var(--acc)}
+.sendrow{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn.wa{background:#25D366;color:#0b2b17}
+.btn.wa:hover{background:#fff}
+.okmsg{grid-column:1/-1;display:none;background:var(--panel);border-left:3px solid var(--acc);padding:16px 18px;color:#DDE0E2}
+.okmsg.on{display:block}
+input:invalid:not(:placeholder-shown){border-color:#E5674D}
+.lbcta{position:absolute;bottom:56px;left:50%;transform:translateX(-50%);white-space:nowrap}
+.fab{position:fixed;right:20px;bottom:20px;z-index:70;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4);transition:transform .2s;opacity:0;pointer-events:none}
+.fab.on{opacity:1;pointer-events:auto}
+.fab:hover{transform:scale(1.07)}
+.fab svg{width:30px;height:30px;fill:#fff}
+.mbar{display:none}
+@media(max-width:760px){
+ .fab{display:none}
+ .mbar{display:grid;grid-template-columns:1fr auto;gap:6px;position:fixed;left:0;right:0;bottom:0;z-index:70;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(13,16,119,.96);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s}
+ .mbar.on{transform:none}
+ .mbar .btn{justify-content:center}
+ body{padding-bottom:0}
+ footer{padding-bottom:90px}
+ .lbcta{bottom:70px}
+}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+html,body{overflow-x:clip}.head h2,.about h2,.contact h2{overflow-wrap:anywhere}@media(max-width:600px){.head h2{font-size:12.5vw}.contact h2{font-size:13vw}}
+
+.who{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.who a{background:var(--panel);padding:26px 24px 24px;display:flex;flex-direction:column;gap:10px;min-height:250px;transition:background .25s,transform .25s;border-top:3px solid transparent}
+.who a:hover{background:#151A8F;border-top-color:var(--acc);transform:translateY(-2px)}
+.who .lbl{color:var(--acc)}
+.who b{font-family:"DynaPuff",system-ui,sans-serif;font-weight:700;font-size:1.64rem;line-height:1}
+.who p{color:var(--mut);font-size:.93rem;flex:1}
+.who .go{font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--txt)}
+@media(max-width:960px){.who{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.who{grid-template-columns:1fr}.who a{min-height:0}}
+.acr{display:grid;grid-template-columns:1.1fr .9fr;gap:6px}
+.acr .box{background:var(--panel);padding:28px}
+.acr dl{display:grid;grid-template-columns:150px 1fr;gap:10px 18px;font-size:.95rem}
+.acr dt{color:var(--mut)}
+.acr dd a{border-bottom:1px solid var(--line)}
+.acr .side2{background:var(--acc);color:#111;padding:28px;display:flex;flex-direction:column;gap:14px}
+.acr .side2 b{font-family:"DynaPuff",system-ui,sans-serif;font-weight:700;font-size:1.87rem;line-height:1}
+.acr .side2 p{font-size:.95rem}
+.acr .side2 .btn{background:#111;color:var(--acc);justify-content:center}
+.acr .side2 .btn:hover{background:#000;color:#fff}
+.acr .side2 .btn.l{background:transparent;color:#111;box-shadow:inset 0 0 0 1px rgba(0,0,0,.4)}
+.acr .side2 .btn.l:hover{background:#111;color:#fff}
+.copied{font-size:.85rem;font-weight:600;min-height:1.2em}
+@media(max-width:860px){.acr{grid-template-columns:1fr}.acr dl{grid-template-columns:1fr;gap:2px 0}.acr dd{margin-bottom:10px}}
+
+.grid .ex{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.82));font-size:.72rem;line-height:1.45;color:#E6E8EA;opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s;pointer-events:none}
+.grid .ex b{display:block;color:var(--acc);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.64rem;margin-bottom:2px}
+.grid a:hover .ex,.grid a:focus-visible .ex{opacity:1;transform:none}
+.lb .ex2{position:absolute;top:18px;left:20px;font-size:.78rem;color:#C9CDD0;line-height:1.5}
+.lb .ex2 b{color:var(--acc);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.66rem;display:block}
+@media(hover:none){.grid .ex{display:none}}
+.lang{font-size:.78rem;font-weight:600;letter-spacing:.16em;color:var(--txt);border:1px solid var(--line);padding:9px 11px;margin-right:8px;transition:border-color .2s}.lang:hover{border-color:var(--acc);color:var(--acc)}
+nav .right{display:flex;align-items:center}
+
+.about .gear{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:0 24px;border-top:0}
+.about .gear h3{grid-column:1/-1;margin-bottom:6px;color:var(--acc)}
+.about .gear div{padding:12px 0;border-right:0;margin:0;border-top:1px solid var(--line)}
+.about .gear b{font-size:1.5rem;margin:4px 0}
+.about .gear .lbl{color:var(--mut)}
+.about .gear p{font-size:.85rem}
+.inuse{margin:44px 0 16px;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline}
+.inuse h3{color:var(--acc)}.inuse p{color:var(--mut);max-width:60ch}
+.proof figure{min-height:300px}
+.stepsl{color:var(--acc);margin-bottom:14px}
+.steps.mini{margin-bottom:clamp(40px,6vw,70px)}
+.steps.mini div{padding:20px 22px}
+.steps.mini .n{font-size:2.2rem}
+.steps.mini b{font-size:1.5rem;margin:8px 0 6px}
+.steps.mini p{font-size:.88rem}
+.svc article{min-height:0}
+@media(max-width:760px){
+ section{padding:52px 0}
+ .head{margin-bottom:22px}
+ .head p{font-size:.92rem}
+ .who{grid-template-columns:1fr 1fr}.who a{padding:18px 16px;min-height:0;gap:6px}.who b{font-size:1.45rem}.who p{display:none}.who .go{font-size:.66rem}
+ .svc{grid-template-columns:1fr}.svc article{padding:18px 20px}.svc h3{font-size:1.6rem;margin:6px 0}.svc p{font-size:.88rem}.svc .go{margin-top:8px}
+ .proof{grid-template-columns:1fr 1fr}.proof figure{min-height:220px}
+ .clubs div{min-height:0;padding:18px 16px}.clubs .lg{height:56px;margin-bottom:12px}.clubs b{font-size:1.5rem}
+ .about .gear{grid-template-columns:1fr 1fr}
+ .acr .box{padding:20px}.acr .side2{padding:22px}
+ .steps.mini{grid-template-columns:1fr}.steps.mini div{padding:16px 18px}.steps.mini p{display:none}
+ .about .ph{aspect-ratio:1/1}
+ .band{padding:18px 20px}
+ .hero h1{font-size:15.5vw}
+}
+#prestations article p.hook{color:var(--acc);font-weight:600;margin-top:10px}
+.hero .cta{flex-wrap:wrap}
+.ig{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.ig a{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:var(--panel)}
+.ig img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ig a:hover img{transform:scale(1.04)}
+.ig span{position:absolute;left:0;right:0;bottom:0;padding:50px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:.85rem;color:#DDE0E2}
+.ig b{display:block;font-weight:600;color:#fff;font-size:.95rem;margin-bottom:2px}
+.igmore{margin-top:22px}
+.about .kit{margin-top:22px;color:var(--mut)}.about .kit b{color:var(--txt)}
+.contact .intro{color:var(--mut);margin:18px 0 6px;max-width:420px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+@media(max-width:860px){.ig{grid-template-columns:1fr 1fr}}
+.hero{align-items:center;justify-content:center;text-align:center}
+.hero .wrap{display:flex;flex-direction:column;align-items:center}
+.hero .ttl{font-family:"Baloo 2",system-ui,sans-serif;font-weight:300;font-size:clamp(2.4rem,5.2vw,4.6rem);letter-spacing:.06em;line-height:1;color:#F2F3F4;margin:14px 0 0}
+.hero .ttl span{display:block;font-family:"Baloo 2",system-ui,sans-serif;font-weight:400;font-size:clamp(.72rem,.9vw,.85rem);letter-spacing:.42em;text-transform:uppercase;color:rgba(242,243,244,.8);margin-top:16px;padding-left:.42em}
+.hero .row{flex-direction:column;align-items:center;justify-content:center;margin-top:30px}
+.hero p{margin:0 auto}
+.hero .cta{justify-content:center}
+.hero::after{background:radial-gradient(ellipse at center,rgba(0,0,0,.5) 0%,rgba(0,0,0,.3) 55%,rgba(0,0,0,.12) 100%),linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 25%,rgba(13,16,119,0) 75%,rgba(13,16,119,1) 100%)!important}
+.ig.ig3{grid-template-columns:repeat(3,1fr);max-width:1100px;margin-left:auto;margin-right:auto}
+#instagram .igmore{text-align:center}
+@media(max-width:700px){.ig.ig3{grid-template-columns:1fr 1fr}.ig.ig3 a:first-child{grid-column:1/-1;aspect-ratio:4/3}}
+nav .wrap{display:grid;grid-template-columns:1fr auto 1fr}
+nav ul{justify-self:center}
+nav .right{justify-self:end}
+@media(max-width:860px){nav .wrap{grid-template-columns:1fr auto}nav .navsp{display:none}nav .right{grid-column:2}}
+.hero .ttl{font-family:"DynaPuff",system-ui,sans-serif!important;font-weight:700!important;font-size:clamp(2.18rem,4.68vw,4.21rem)!important;line-height:1!important}
+.hero .sub{text-align:center;font-size:clamp(1.02rem,1.25vw,1.2rem);font-weight:500;line-height:1.55;color:#fff;max-width:none;text-shadow:0 1px 2px rgba(0,0,0,.8),0 2px 18px rgba(0,0,0,.65)}
+.hero .lbl,.hero .ttl,.hero .ttl span{text-shadow:0 1px 2px rgba(0,0,0,.7),0 2px 20px rgba(0,0,0,.55)}
+
+input,select,textarea{font-family:"Baloo 2",system-ui,sans-serif}
+
+/* moins de formes : plus de cadres, de fonds ni de bordures */
+section,footer{border-top:0}
+.btn.o,.btn.l,.acr .side2 .btn.l{background:none!important;box-shadow:none!important;color:var(--txt);padding-left:4px;padding-right:4px;text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:6px}
+.btn.o:hover,.btn.l:hover{color:var(--acc);box-shadow:none}
+.lang{border:0;padding:9px 6px}
+.tabs{border-bottom:0}
+.tabs button[aria-selected=true]::after{height:2px;bottom:4px}
+.clubs{border:0;gap:8px 30px}
+.clubs div{border:0;padding:10px 0;min-height:0;align-items:flex-start}
+.svc{gap:34px 46px}
+.svc article{background:none!important;padding:0;min-height:0;transform:none!important}
+.svc article[data-b]:hover h3{color:var(--acc)}
+.band{background:none;border:0;padding:0;margin-top:40px;justify-content:center;gap:18px}
+.acr .box{background:none;padding:0}
+.acr .side2{background:none;color:var(--txt);padding:0;gap:16px;align-items:flex-start}
+.acr .side2 b{color:var(--acc)}
+.acr .side2 p{color:var(--mut)}
+.acr .side2 .btn:not(.l){background:var(--acc);color:#111}
+.acr .side2 .btn.l{color:var(--txt)}
+.acr{gap:clamp(28px,5vw,80px)}
+.links{gap:0}
+.links a{background:none;padding:12px 0;justify-content:flex-start;gap:14px}
+.links a:hover{background:none;color:var(--acc)}
+.links a:hover span{color:var(--acc)}
+.okmsg{background:none;border:0;padding:6px 0;color:var(--acc)}
+.ig{gap:14px}
+.proof{gap:14px}
+.grid{gap:8px}
+button.btn{border:0}
+
+/* aucun bouton en case : tout en liens soulignés */
+.btn,a.btn,button.btn,.acr .side2 .btn:not(.l),.svc .note .btn,nav .btn,.mbar .btn{background:none!important;box-shadow:none!important;border:0!important;color:var(--acc)!important;padding:8px 2px!important;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;text-decoration-color:currentColor}
+.btn.o,.btn.l{color:var(--txt)!important;text-decoration-color:var(--acc)}
+.btn.wa{color:#25D366!important}
+.btn:hover,.btn.o:hover,.btn.l:hover{color:#fff!important}
+.hero .cta{gap:10px 34px}
+.sendrow{gap:10px 30px}
+.mbar{background:rgba(13,16,119,.96)}
+
+/* moins de codes « modèle » */
+.lbl,form label,nav ul a,.btn,.hero .ttl span{text-transform:none!important;letter-spacing:0!important}
+.lbl{font-size:.95rem;font-weight:500}
+.hero .lbl.acc{font-size:1rem;color:#F2F3F4;margin-bottom:6px}
+nav ul a{font-size:.95rem;font-weight:500}
+.btn{font-size:1rem!important;font-weight:600}
+form label{font-size:.9rem;font-weight:500}
+.head{display:block}
+.head p{margin-top:14px}
+.acc{color:inherit}
+.about .h{color:var(--txt)}
+
+/* palette bleu et argent */
+.h,.hero .ttl,.head h2,.contact h2,.about h2{color:var(--silver)!important}
+.btn,a.btn{color:#fff!important;text-decoration-color:var(--silver)}
+.btn.o,.btn.l{color:var(--silver)!important;text-decoration-color:var(--silver)}
+.btn:hover,.btn.o:hover,.btn.l:hover{color:var(--silver)!important}
+.acr .side2 b{color:#fff}
+.tabs button[aria-selected=true]::after{background:var(--silver)}
+.tabs button{color:#7F86C4}
+input:focus,select:focus,textarea:focus{border-color:var(--silver)}
+::selection{background:var(--silver);color:var(--bg)}
+
+/* tout centré */
+.head{text-align:center}.head p{margin:14px auto 0}
+.tabs{justify-content:center}
+.band{justify-content:center;text-align:center;flex-direction:column}
+.about{grid-template-columns:1fr!important;justify-items:center;text-align:center;max-width:760px;margin:0 auto}
+.about .ph{width:min(360px,80vw)}
+.about .kit{margin-left:auto;margin-right:auto}
+.about p{margin-left:auto!important;margin-right:auto!important}
+.clubs{justify-content:center;display:flex!important;flex-wrap:wrap}
+.clubs div{align-items:center!important;text-align:center;width:180px}
+.svc{text-align:center}
+.acr{grid-template-columns:1fr!important;justify-items:center;text-align:center}
+.acr dl{max-width:680px;text-align:left;margin:0 auto}
+.acr .side2{align-items:center!important}
+.contact{grid-template-columns:1fr!important;justify-items:center;text-align:center;max-width:760px;margin:0 auto}
+.contact .intro{margin-left:auto;margin-right:auto}
+.links a{justify-content:center}
+form{width:100%;text-align:left}
+.sendrow{grid-column:1/-1;justify-content:center;display:flex;flex-wrap:wrap}
+.okmsg{text-align:center}
+footer .wrap{justify-content:center;text-align:center;flex-direction:column;align-items:center}
+.igmore{text-align:center}
+
+/* décor dessiné */
+.deco{position:absolute;inset:0;pointer-events:none;z-index:3;overflow:hidden}
+section{position:relative}
+.deco img{position:absolute;opacity:.55;pointer-events:none;user-select:none;transform:rotate(var(--r));animation:flotte 2.6s ease-in-out infinite alternate}
+@keyframes flotte{0%{transform:translate(0,calc(var(--s,0px)*var(--k,0))) rotate(var(--r))}50%{transform:translate(var(--dx),calc(var(--dy) + var(--s,0px)*var(--k,0))) rotate(calc(var(--r) + var(--rr)))}100%{transform:translate(calc(var(--dx)*-.6),calc(var(--dy)*.4 + var(--s,0px)*var(--k,0))) rotate(calc(var(--r) - var(--rr)*.6))}}
+.deco .sym{pointer-events:auto;cursor:grab;transition:opacity .2s;touch-action:none;-webkit-user-drag:none}
+.deco .sym.drag{cursor:grabbing;animation:none!important;opacity:1;z-index:5;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
+.deco .sym:hover,.deco .sym.on{opacity:.95}
+.decotip{position:absolute;z-index:4;transform:translate(-50%,-100%);background:none;color:#fff;font-size:.9rem;font-weight:600;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.decotip.on{opacity:1}
+@media(max-width:759px){.deco img{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.deco .sym{transition:none}.deco img{animation:none}}
+.dust.sp{animation-duration:1.1s}
+.dust{position:absolute;z-index:6;pointer-events:none;font-family:"DynaPuff",sans-serif;font-weight:700;color:#fff;white-space:pre;text-shadow:0 0 8px rgba(183,188,191,.9),0 0 18px rgba(255,255,255,.5);animation:dust 2.4s ease-out forwards}
+@keyframes dust{0%{opacity:0;transform:translate(-50%,-50%) scale(1.3)}8%{opacity:1;transform:translate(-50%,-50%) scale(1)}65%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(.9)}}
+@media (prefers-reduced-motion:reduce){.dust{animation-duration:.6s}}
+.mobnote{display:none;font-size:.82rem;color:var(--mut);margin-bottom:8px}
+@media(max-width:759px){.mobnote{display:block}}
+.inapp{position:fixed;left:0;right:0;bottom:0;z-index:90;padding:22px 22px calc(22px + env(safe-area-inset-bottom));background:rgba(9,11,90,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);text-align:center;transform:translateY(110%);transition:transform .4s}
+.inapp.on{transform:none}
+.inapp b{display:block;font-family:"DynaPuff",sans-serif;font-weight:700;color:var(--silver);font-size:1.15rem;line-height:1.2;margin-bottom:6px}
+.inapp p{font-size:.95rem;color:var(--txt);margin:0 0 10px}
+.inapp button{background:none;border:0;color:#fff;font:600 1rem "Baloo 2",sans-serif;text-decoration:underline;text-underline-offset:6px;cursor:pointer;padding:6px 10px}
+/* ===== Nouveau déroulé ===== */
+html{scroll-behavior:smooth}
+/* hero diaporama */
+.nhero{position:relative;height:100svh;min-height:560px;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;background:#000}
+.nhero .slides,.nhero .sl{position:absolute;inset:0}
+.nhero .sl{background-size:cover;background-position:center;opacity:0;transform:scale(1.08);transition:opacity 1.6s ease,transform 7s linear}
+.nhero .sl.on{opacity:1;transform:scale(1)}
+.nhero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,.45),rgba(0,0,0,.2) 60%,rgba(0,0,0,.35)),linear-gradient(180deg,rgba(0,0,0,.4),transparent 30%,transparent 70%,rgba(13,16,119,.85))}
+.nhc{position:relative;z-index:2;padding:0 20px;margin-top:-40px}
+.nhc .kick{color:#F2F3F4;font-size:1rem;font-weight:500;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.nhc .ttl{font-family:"DynaPuff",sans-serif;font-weight:700;font-size:clamp(3rem,8vw,7rem);line-height:1;color:#F2F3F4;margin:10px 0 14px;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.nhc .sub{color:#fff;font-weight:500;font-size:clamp(1.02rem,1.3vw,1.25rem);text-shadow:0 1px 10px rgba(0,0,0,.7)}
+.hbar{position:absolute;z-index:3;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;gap:22px;padding:14px 26px;background:rgba(242,243,244,.96);color:#0D1077;white-space:nowrap;text-decoration:none;transition:transform .3s}
+.hbar:hover{transform:translateX(-50%) translateY(-3px)}
+.hb1{font-size:.8rem;font-weight:600;color:#565b8f;max-width:120px;white-space:normal;line-height:1.2;text-align:left}
+.hb2{font-family:"DynaPuff",sans-serif;font-weight:700;font-size:1.25rem}.hb2 i{font-style:normal;font-family:"Baloo 2",sans-serif;font-weight:500;font-size:.95rem;margin:0 6px;color:#565b8f}
+.hb3{font-weight:700;text-decoration:underline;text-underline-offset:5px}
+/* manifeste */
+.manif{background:radial-gradient(ellipse 80% 70% at 50% 45%,#1C2BC4 0%,#0D1077 70%);text-align:center;padding:clamp(90px,14vw,170px) 0;overflow:hidden}
+.manif::before{content:"";position:absolute;inset:-20%;background:repeating-linear-gradient(115deg,transparent 0 60px,rgba(255,255,255,.035) 60px 120px);pointer-events:none}
+.big{font-family:"DynaPuff",sans-serif;font-weight:700;font-size:clamp(2.4rem,6.4vw,5.6rem);line-height:1.02;color:#F2F3F4;max-width:1100px;margin:0 auto}
+.duo{display:flex;justify-content:center;align-items:stretch;gap:34px;margin-top:38px}
+.duo i{width:1px;background:rgba(183,188,191,.6)}
+.duo b{display:block;font-family:"DynaPuff",sans-serif;font-weight:700;color:var(--silver);font-size:1.2rem}
+.duo span{color:var(--mut)}
+/* vision : texte géant défilant + photo inclinée */
+.vision{padding:clamp(80px,10vw,140px) 0;overflow:hidden}
+.mqbig{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);pointer-events:none;opacity:.14;white-space:nowrap}
+.mqbig .mqi{display:inline-flex;gap:60px;animation:defile 40s linear infinite}
+.mqbig span{font-family:"DynaPuff",sans-serif;font-weight:700;font-size:clamp(6rem,16vw,15rem);line-height:1;color:transparent;-webkit-text-stroke:2px #B7BCBF}
+@keyframes defile{to{transform:translateX(-50%)}}
+.vw{display:grid!important;grid-template-columns:minmax(260px,420px) 1fr!important;gap:clamp(30px,6vw,90px);align-items:center;text-align:left!important;max-width:1100px}
+.vph img{width:100%;aspect-ratio:4/5;object-fit:cover;transform:rotate(-5deg);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.vtx .h{text-align:left}
+.vtx p{margin:16px 0 0;max-width:520px}
+.pil{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px}
+.pil a{display:flex;align-items:center;gap:16px;font-family:"DynaPuff",sans-serif;font-weight:700;font-size:clamp(1.2rem,2vw,1.6rem);color:#F2F3F4;text-decoration:none}
+.pil a:hover{color:var(--silver)}
+.pil .ar{flex:0 0 44px;height:44px;display:grid;place-items:center;border-radius:50%;background:#F2F3F4;color:#0D1077;font-family:"Baloo 2";font-size:1.2rem;transition:transform .3s}
+.pil a:hover .ar{transform:translateX(5px)}
+.vtx .kit{color:var(--mut);margin-top:26px}
+/* chiffres */
+.hist{text-align:center;padding:clamp(70px,9vw,120px) 0}
+.hist .lead{max-width:720px;margin:16px auto 40px;color:var(--mut)}
+.cts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ct{position:relative;margin:0;aspect-ratio:3/4;overflow:hidden}
+.ct img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.ct:hover img{transform:scale(1.05)}
+.ct figcaption{position:absolute;left:0;right:0;bottom:0;padding:80px 16px 18px;text-align:left;background:linear-gradient(transparent,rgba(13,16,119,.95) 65%)}
+.ct b{display:block;font-family:"DynaPuff",sans-serif;font-weight:700;font-size:clamp(2.4rem,4vw,3.6rem);line-height:1;color:#fff}
+.ct span{color:#DDE0E2;font-size:.95rem;line-height:1.3;display:block;margin-top:6px}
+/* actu */
+.news{padding:clamp(70px,9vw,120px) 0}
+.news .h{text-align:left!important}
+.nws{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:34px}
+.nw{display:block;text-decoration:none;color:inherit}
+.nwi{display:block;aspect-ratio:4/3;overflow:hidden}
+.nwi img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.nw:hover img{transform:scale(1.05)}
+.nwd{display:block;margin-top:12px;font-size:.85rem;color:var(--mut)}
+.nwt{display:block;font-family:"DynaPuff",sans-serif;font-weight:700;font-size:1.3rem;line-height:1.15;margin-top:4px}
+.nw:hover .nwt{text-decoration:underline;text-underline-offset:5px}
+.more{text-align:center;margin-top:34px}
+/* panneaux empilés */
+.stack{position:relative}
+.pn{position:sticky;top:0;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:110px 0 90px!important;box-shadow:0 -20px 50px rgba(0,0,0,.25)}
+.pn0{background:linear-gradient(135deg,#1A2FD6,#0D1077)}
+.pn1{background:linear-gradient(135deg,#2A1FB8,#0E0E6E)}
+.pn2{background:linear-gradient(135deg,#0F4FD1,#0A1A8A)}
+.pn3{background:linear-gradient(135deg,#3A2AA8,#141061)}
+.pn4{background:linear-gradient(135deg,#F2F3F4,#C9CDD0);color:#14163A}
+.pn4 .h{color:#0D1077!important}.pn4 .btn{color:#0D1077!important;text-decoration-color:#0D1077}.pn4 .btn.l{color:#14163A!important}.pn4 a{color:#0D1077}.pn4 dt{color:#565b8f}.pn4 .copied{color:#0D1077}
+.pnw{position:relative;z-index:2;display:grid!important;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center;text-align:left!important;width:100%}
+.pnt .h{text-align:left!important}
+.pnt p{margin:18px 0 22px;max-width:520px;font-size:1.08rem}
+.pni img{width:100%;aspect-ratio:4/3;object-fit:cover;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.pn4 .pni img{aspect-ratio:4/5;max-width:380px;margin-left:auto;display:block}
+.pnout{position:absolute;left:0;right:0;bottom:-2vw;white-space:nowrap;pointer-events:none;opacity:.12}
+.pnout span{display:inline-block;font-family:"DynaPuff",sans-serif;font-weight:700;font-size:clamp(5rem,13vw,12rem);color:transparent;-webkit-text-stroke:2px #fff;animation:defile 30s linear infinite}
+.pn4 .pnout span{-webkit-text-stroke:2px #0D1077}
+.acrdl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0 0 22px;font-size:.95rem}
+.acrdl dd{margin:0}
+.acta{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center;margin:0!important}
+/* carte */
+.carte{padding:clamp(70px,9vw,120px) 0;text-align:center}
+.tg{display:flex;justify-content:center;gap:8px;margin:24px 0 10px;flex-wrap:wrap}
+.tg button{background:none;border:0;color:var(--mut);font:600 1rem "Baloo 2",sans-serif;padding:8px 14px;cursor:pointer;text-decoration:underline transparent;text-underline-offset:7px;text-decoration-thickness:2px}
+.tg button.on{color:#fff;text-decoration-color:var(--silver)}
+.mapw{display:grid;grid-template-columns:minmax(0,560px) minmax(240px,340px);justify-content:center;align-items:center;gap:30px}
+.map{width:100%;height:auto;overflow:visible}
+.map .fr{fill:rgba(183,188,191,.12);stroke:#B7BCBF;stroke-width:2;stroke-linejoin:round}
+.mk{cursor:pointer;transition:opacity .3s}
+.mk .halo{fill:#F2F3F4;opacity:.12;transition:opacity .3s,r .3s}
+.mk:hover .halo,.mk.sel .halo,.mk:focus .halo{opacity:.35}
+.mk image{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.mk.off{opacity:.12;pointer-events:none}
+@keyframes pulse{50%{transform:scale(1.15)}}
+.mapinfo{text-align:left;min-height:120px}
+.mapinfo b{display:block;font-family:"DynaPuff",sans-serif;font-weight:700;font-size:1.6rem;color:var(--silver);margin-bottom:8px}
+.mapinfo .mih{color:var(--mut)}
+/* disciplines */
+.disc{padding:clamp(60px,8vw,110px) 0;overflow:hidden}
+.mq{white-space:nowrap;overflow:hidden;padding:4px 0}
+.mqi{display:inline-flex;align-items:center;animation:defile 36s linear infinite}
+.mq.m1 .mqi{animation-direction:reverse;animation-duration:42s}
+.mq span{font-family:"DynaPuff",sans-serif;font-weight:700;font-size:clamp(2.6rem,7vw,6rem);line-height:1.1;padding:0 10px;color:#F2F3F4}
+.mq.m1 span{color:transparent;-webkit-text-stroke:2px #B7BCBF}
+.msym{height:clamp(34px,5vw,60px);width:auto;opacity:.8;margin:0 14px}
+/* rejoindre */
+.join{background:linear-gradient(135deg,#1A2FD6 0%,#0D1077 60%);padding:clamp(80px,10vw,130px) 0}
+.jw{display:grid!important;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:start;text-align:left!important;max-width:1200px!important}
+.join .big{text-align:left;margin:0;font-size:clamp(2.4rem,5vw,4.4rem)}
+.join .intro{margin:18px 0 22px!important;text-align:left}
+.join .links a{justify-content:flex-start!important}
+/* logos */
+.fam{text-align:center;padding:clamp(60px,8vw,100px) 0}
+.lgs{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:30px 56px;margin-top:30px}
+.lgs img{height:70px;width:auto;opacity:.9;transition:transform .3s}
+.lgs img:hover{transform:scale(1.08)}
+/* responsive */
+@media(max-width:860px){
+ .hbar{gap:12px;padding:12px 16px;bottom:16px;width:calc(100% - 32px);justify-content:space-between}
+ .hb1{display:none}.hb2{font-size:1rem}.hb3{font-size:.9rem}
+ .duo{flex-direction:column;gap:16px}.duo i{width:60px;height:1px;margin:0 auto}
+ .vw{grid-template-columns:1fr!important;text-align:center!important}
+ .vph{max-width:300px;margin:0 auto}.vtx .h{text-align:center}.vtx p{margin-left:auto;margin-right:auto}.pil{justify-content:center}.pil a{justify-content:flex-start}
+ .cts{grid-template-columns:1fr 1fr}
+ .nws{grid-template-columns:1fr}.news .h{text-align:center!important}
+ .pn{position:relative;min-height:0}
+ .pnw{grid-template-columns:1fr}.pn4 .pni img{margin:0 auto}
+ .mapw{grid-template-columns:1fr}.mapinfo{text-align:center}
+ .jw{grid-template-columns:1fr}.join .big,.join .intro{text-align:center}.join .links a{justify-content:center!important}
+ .lgs img{height:52px}
+}
+@media (prefers-reduced-motion:reduce){.mqi,.mqbig .mqi,.pnout span,.mk image{animation:none}.nhero .sl{transition:opacity .6s}}
+
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <span class="navsp"></span>
+  <ul>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#apropos">À propos</a></li>
+    <li><a href="#prestations">Prestations</a></li>
+    <li><a href="#clubs">Clubs</a></li>
+    <li><a href="#accreditation">Accréditation</a></li>
+  </ul>
+  <div class="right"><a class="lang" href="en/" hreflang="en" lang="en" title="English version">EN</a><a href="#contact" class="btn">Me contacter</a></div>
+</div></nav>
+
+<header class="nhero" id="top">
+  <div class="slides" aria-hidden="true"><div class="sl on" style="background-image:url(img/hero.jpg)"></div><div class="sl" style="background-image:url(img/pro/07.jpg)"></div><div class="sl" style="background-image:url(img/pro/10.jpg)"></div><div class="sl" style="background-image:url(img/handball/11.jpg)"></div><div class="sl" style="background-image:url(img/football/06.jpg)"></div></div>
+  <div class="nhc">
+    <p class="kick">Basé à Caen</p>
+    <h1 class="ttl">GabrielTNDR</h1>
+    <p class="sub">Photographe de sport, au bord des terrains normands.</p>
+  </div>
+  <a class="hbar" href="#portfolio" data-tab="pro"><span class="hb1">Dernier match couvert</span><span class="hb2">SM Caen <i>contre</i> AS Cannes</span><span class="hb3">Voir les photos</span></a>
+</header>
+
+<section class="manif" id="manifeste"><div class="wrap">
+  <h2 class="big rv">Je capte vos émotions sur les terrains</h2>
+  <div class="duo rv"><div><b>Football, futsal et handball</b><span>Matchs, coulisses, portraits</span></div><i></i><div><b>Caen et toute la Normandie</b><span>Déplacements partout en France</span></div></div>
+</div></section>
+
+<section class="vision" id="apropos">
+  <div class="mqbig" aria-hidden="true"><div class="mqi"><span>GABRIELTNDR</span><span>PHOTOGRAPHE</span><span>GABRIELTNDR</span><span>PHOTOGRAPHE</span><span>GABRIELTNDR</span><span>PHOTOGRAPHE</span></div></div>
+  <div class="wrap vw">
+    <div class="vph rv"><img src="img/gabriel.jpg" alt="Gabriel Tondeur au bord du terrain" loading="lazy"></div>
+    <div class="vtx rv">
+      <h2 class="h">Passionné de photo sportive</h2>
+      <p>Je suis responsable communication du Sporting Club Hérouville et passionné de photographie sportive. Je viens capter vos émotions et moments forts sur les terrains.</p>
+      <ul class="pil"><li><a href="#match"><span class="ar">→</span>Couverture de match</a></li><li><a href="#joueur"><span class="ar">→</span>Couverture d'un joueur</a></li><li><a href="#evenement"><span class="ar">→</span>Événement de club</a></li></ul>
+      <p class="kit"><b>Mon matériel :</b> Sony A7 IV, Sony A6400, Sigma 70-200 f/2.8, Tamron 17-70 f/2.8.</p>
+    </div>
+  </div>
+</section>
+
+<section class="hist" id="chiffres"><div class="wrap">
+  <h2 class="h rv">Au bord des terrains</h2>
+  <p class="lead rv">Des terrains de district jusqu'à la Ligue 3, je suis les clubs normands toute la saison.</p>
+  <div class="cts"><figure class="ct rv"><img src="img/handball/03-s.jpg" alt="" loading="lazy"><figcaption><b data-n="5" data-p="" data-s="">0</b><span>clubs suivis en saison</span></figcaption></figure><figure class="ct rv"><img src="img/futsal/02-s.jpg" alt="" loading="lazy"><figcaption><b data-n="3" data-p="" data-s="">0</b><span>sports photographiés</span></figcaption></figure><figure class="ct rv"><img src="img/pro/03-s.jpg" alt="" loading="lazy"><figcaption><b data-n="1" data-p="" data-s="">0</b><span>premier match de Ligue 3</span></figcaption></figure><figure class="ct rv"><img src="../assets/lamine-poster.jpg" alt="" loading="lazy"><figcaption><b data-n="1" data-p="+" data-s=" M">+0 M</b><span>d'impressions sur la Lamine Futsal Cup</span></figcaption></figure></div>
+</div></section>
+
+<section id="portfolio"><div class="wrap">
+  <div class="head rv"><h2 class="h">Portfolio</h2></div>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="grid" id="grid" role="tabpanel"></div>
+</div></section>
+
+<section class="news" id="instagram"><div class="wrap">
+  <h2 class="h rv">Mon actualité</h2>
+  <div class="nws"><a class="nw rv" href="https://www.instagram.com/p/DghXEEGjvnK/" target="_blank" rel="noopener"><span class="nwi"><img src="img/ig/smcaen-ascannes.jpg" alt="" loading="lazy"></span><span class="nwd">4 décembre 2026</span><span class="nwt">SM Caen contre AS Cannes, mon premier match de Ligue 3</span></a><a class="nw rv" href="https://www.instagram.com/p/DgW-qKxjvLM/" target="_blank" rel="noopener"><span class="nwi"><img src="img/ig/cest-cadeau.jpg" alt="" loading="lazy"></span><span class="nwd">29 novembre 2026</span><span class="nwt">C'est cadeau</span></a><a class="nw rv" href="https://www.instagram.com/p/Df7Se6Zjkgl/" target="_blank" rel="noopener"><span class="nwi"><img src="img/ig/unposted.jpg" alt="" loading="lazy"></span><span class="nwd">19 novembre 2026</span><span class="nwt">Unposted, les photos jamais publiées</span></a></div>
+  <p class="more rv"><a class="btn o" href="https://www.instagram.com/gabrieltndr/" target="_blank" rel="noopener">Tout voir sur Instagram</a></p>
+</div></section>
+
+<div class="stack" id="prestations">
+<section class="pn pn0" id="match"><div class="wrap pnw">
+  <div class="pnt"><h2 class="h">Couverture de match</h2><p>Je couvre tout le match, de l'échauffement au vestiaire. Vous recevez une sélection retouchée sous 48 h, pour moins de 25 € par joueur.</p><a class="btn" href="#contact" data-b="Couverture de match">Demander un devis</a></div>
+  <div class="pni"><img src="img/pro/04.jpg" alt="" loading="lazy"></div>
+</div><div class="pnout" aria-hidden="true"><span>MATCH MATCH MATCH MATCH</span></div></section>
+<section class="pn pn1" id="joueur"><div class="wrap pnw">
+  <div class="pnt"><h2 class="h">Couverture d'un joueur</h2><p>Je suis un seul joueur pendant tout le match, avec quelques portraits à la fin. Pratique pour un profil ou un dossier de recrutement.</p><a class="btn" href="#contact" data-b="Photos joueur / portrait">Demander un devis</a></div>
+  <div class="pni"><img src="img/portraits/04.jpg" alt="" loading="lazy"></div>
+</div><div class="pnout" aria-hidden="true"><span>JOUEUR JOUEUR JOUEUR JOUEUR</span></div></section>
+<section class="pn pn2" id="evenement"><div class="wrap pnw">
+  <div class="pnt"><h2 class="h">Événement de club</h2><p>Pour un tournoi ou une fête de club, je reste toute la journée et je garde les moments qui comptent.</p><a class="btn" href="#contact" data-b="Événement / tournoi">Demander un devis</a></div>
+  <div class="pni"><img src="img/futsal/01.jpg" alt="" loading="lazy"></div>
+</div><div class="pnout" aria-hidden="true"><span>ÉVÉNEMENT ÉVÉNEMENT ÉVÉNEMENT ÉVÉNEMENT</span></div></section>
+<section class="pn pn3" id="strategie"><div class="wrap pnw">
+  <div class="pnt"><h2 class="h">Stratégie de communication</h2><p>Je conseille les clubs sur leur communication, pour un événement ou toute la saison. C'est mon métier au SCH.</p><a class="btn" href="#contact" data-b="Stratégie de communication">Demander un devis</a></div>
+  <div class="pni"><img src="../assets/partenaire-maillots.jpg" alt="" loading="lazy"></div>
+</div><div class="pnout" aria-hidden="true"><span>STRATÉGIE STRATÉGIE STRATÉGIE STRATÉGIE</span></div></section>
+<section class="pn pn4" id="accreditation"><div class="wrap pnw">
+  <div class="pnt"><h2 class="h">Accréditation</h2><p>Pour les attachés de presse et les organisateurs. Ma fiche et mes infos sont là pour votre formulaire, il ne reste qu'à me confirmer l'accréditation.</p><dl class="acrdl"><dt>Fonction</dt><dd>Photographe sport, responsable communication du SC Hérouville</dd><dt>Basé à</dt><dd>Caen (14), Normandie</dd><dt>Matériel</dt><dd>Sony A7 IV, Sony A6400, Sigma 70-200 f/2.8</dd><dt>Contact</dt><dd><a href="tel:+33659189721">06 59 18 97 21</a>, <a href="mailto:gabrieltondeur14@gmail.com">gabrieltondeur14@gmail.com</a></dd></dl><p class="acta"><a class="btn" href="#contact" data-b="Accréditation (match / événement)">Confirmer mon accréditation</a><a class="btn l" href="fiche-accreditation.pdf" download>Télécharger la fiche (PDF)</a><button class="btn l" type="button" id="copy">Copier mes informations</button><span class="copied" id="copied" role="status"></span></p></div>
+  <div class="pni"><img src="img/gabriel-fiche.jpg" alt="" loading="lazy"></div>
+</div><div class="pnout" aria-hidden="true"><span>ACCRÉDITATION ACCRÉDITATION ACCRÉDITATION ACCRÉDITATION</span></div></section>
+</div>
+
+<section class="carte" id="clubs"><div class="wrap">
+  <h2 class="h rv">Les terrains où je passe</h2>
+  <div class="tg rv" role="tablist"><button class="on" data-f="all">Tous</button><button data-f="home">Mes clubs</button><button data-f="away">Matchs à l'extérieur</button></div>
+  <div class="mapw rv">
+    <svg class="map" viewBox="0 0 605 590" role="img" aria-label="Les terrains où je passe"><path d="M345.0 29.8 L304.5 41.0 L304.5 72.0 L295.9 90.6 L261.8 106.1 L242.6 115.4 L240.5 130.9 L227.7 140.2 L189.2 135.2 L182.8 115.4 L155.1 115.4 L167.9 146.4 L172.2 180.5 L138.0 183.6 L108.2 171.2 L65.5 177.4 L33.5 196.0 L48.4 220.8 L56.9 233.2 L108.2 251.8 L129.5 264.2 L142.3 276.6 L155.1 301.4 L185.0 332.4 L189.2 369.6 L185.0 394.4 L182.8 431.6 L176.4 468.8 L170.0 502.9 L159.4 509.1 L206.3 537.0 L266.1 543.2 L308.7 561.8 L368.5 564.9 L366.4 530.8 L385.6 512.2 L415.4 502.9 L445.3 509.1 L466.7 518.4 L500.8 524.6 L532.8 496.7 L556.3 482.4 L564.8 456.4 L530.7 444.0 L534.9 406.8 L526.4 357.2 L496.5 332.4 L509.3 320.0 L496.5 307.6 L534.9 258.0 L560.5 245.6 L569.1 183.6 L586.2 158.8 L517.9 149.5 L483.7 124.7 L445.3 109.2 L443.2 87.5 L415.4 99.9 L394.1 78.2 L368.5 50.3 L345.0 29.8 Z" class="fr"/><g class="mk" data-p="caen" data-g="home" tabindex="0" role="button" aria-label="Caen et Hérouville"><circle cx="220.4" cy="147.6" r="20" class="halo"/><image href="img/deco/sym-lion.svg" x="203.4" y="130.6" width="34" height="34"/></g><g class="mk" data-p="paris" data-g="away" tabindex="0" role="button" aria-label="Paris"><circle cx="350.5" cy="157.5" r="20" class="halo"/><image href="img/deco/sym-eiffel.svg" x="333.5" y="140.5" width="34" height="34"/></g><g class="mk" data-p="versailles" data-g="away" tabindex="0" role="button" aria-label="Versailles"><circle cx="311.1" cy="183.2" r="20" class="halo"/><image href="img/deco/sym-lys.svg" x="294.1" y="166.2" width="34" height="34"/></g><g class="mk" data-p="lens" data-g="away" tabindex="0" role="button" aria-label="Lens"><circle cx="357.0" cy="70.1" r="20" class="halo"/><image href="img/deco/sym-lampe.svg" x="340.0" y="53.099999999999994" width="34" height="34"/></g><g class="mk" data-p="cannes" data-g="away" tabindex="0" role="button" aria-label="Cannes"><circle cx="535.4" cy="496.7" r="20" class="halo"/><image href="img/deco/sym-dragon.svg" x="518.4" y="479.7" width="34" height="34"/></g></svg>
+    <div class="mapinfo" id="mapinfo" aria-live="polite"><p class="mih">Touchez un symbole pour découvrir le club.</p></div>
+  </div>
+</div></section>
+
+<section class="disc" id="disciplines">
+  <div class="mq m0"><div class="mqi"><span>Football</span> <img class="msym" src="img/deco/sym-lion.svg" alt=""> <span>Futsal</span> <img class="msym" src="img/deco/sym-viking.svg" alt=""> <span>Handball</span> <img class="msym" src="img/deco/sym-chateau.svg" alt=""> <span>Ligue 3</span> <img class="msym" src="img/deco/sym-hache.svg" alt=""> <span>Football</span> <img class="msym" src="img/deco/sym-lion.svg" alt=""> <span>Futsal</span> <img class="msym" src="img/deco/sym-viking.svg" alt=""> <span>Handball</span> <img class="msym" src="img/deco/sym-chateau.svg" alt=""> <span>Ligue 3</span> <img class="msym" src="img/deco/sym-hache.svg" alt=""> </div></div><div class="mq m1"><div class="mqi"><span>Portraits</span> <img class="msym" src="img/deco/sym-hache.svg" alt=""> <span>Média day</span> <img class="msym" src="img/deco/sym-eiffel.svg" alt=""> <span>Coulisses</span> <img class="msym" src="img/deco/sym-lys.svg" alt=""> <span>Vestiaire</span> <img class="msym" src="img/deco/sym-lampe.svg" alt=""> <span>Portraits</span> <img class="msym" src="img/deco/sym-hache.svg" alt=""> <span>Média day</span> <img class="msym" src="img/deco/sym-eiffel.svg" alt=""> <span>Coulisses</span> <img class="msym" src="img/deco/sym-lys.svg" alt=""> <span>Vestiaire</span> <img class="msym" src="img/deco/sym-lampe.svg" alt=""> </div></div><div class="mq m0"><div class="mqi"><span>Émotions</span> <img class="msym" src="img/deco/sym-lampe.svg" alt=""> <span>Célébrations</span> <img class="msym" src="img/deco/sym-dragon.svg" alt=""> <span>Tribunes</span> <img class="msym" src="img/deco/sym-lion.svg" alt=""> <span>Avant-match</span> <img class="msym" src="img/deco/sym-viking.svg" alt=""> <span>Émotions</span> <img class="msym" src="img/deco/sym-lampe.svg" alt=""> <span>Célébrations</span> <img class="msym" src="img/deco/sym-dragon.svg" alt=""> <span>Tribunes</span> <img class="msym" src="img/deco/sym-lion.svg" alt=""> <span>Avant-match</span> <img class="msym" src="img/deco/sym-viking.svg" alt=""> </div></div>
+  <p class="more"><a class="btn" href="#portfolio">Voir le portfolio</a></p>
+</section>
+
+<section class="join" id="contact"><div class="wrap jw">
+  <div class="jt rv">
+    <h2 class="big">Travaillons ensemble !</h2>
+    <p class="intro">Un match, un événement, une accréditation : remplissez le formulaire, je vous réponds vite. Le devis est gratuit.</p>
+    <div class="links">
+      <a href="https://wa.me/33659189721" target="_blank" rel="noopener">WhatsApp <span>06 59 18 97 21</span></a>
+      <a href="https://www.instagram.com/gabrieltndr/" target="_blank" rel="noopener">Instagram <span>@gabrieltndr</span></a>
+      <a href="mailto:gabrieltondeur14@gmail.com">E-mail <span>gabrieltondeur14@gmail.com</span></a>
+    </div>
+  </div>
+  <form id="f" class="rv" novalidate>
+    <label>Nom / club *<input name="nom" required autocomplete="organization" placeholder="Ex. : US Caen, Jean Dupont"></label>
+    <label>Téléphone ou e-mail *<input name="contact" required autocomplete="email" placeholder="Pour vous répondre"></label>
+    <label>Sport<select name="sport"><option>Football</option><option>Futsal</option><option>Handball</option><option>Autre</option></select></label>
+    <label>Date<input name="date" type="date"></label>
+    <label>Besoin<select name="besoin"><option value="Couverture de match">Couverture de match</option><option value="Photos joueur / portrait">Couverture d'un joueur</option><option value="Événement / tournoi">Événement de club</option><option value="Stratégie de communication">Stratégie de communication</option><option value="Accréditation (match / événement)">Accréditation (match / événement)</option><option value="Autre">Autre</option></select></label>
+    <label>Lieu<input name="lieu" placeholder="Ville, stade, salle"></label>
+    <label class="f">Message<textarea name="msg" placeholder="Quelques mots sur votre projet (facultatif)"></textarea></label>
+    <div class="sendrow"><button class="btn wa" type="submit" data-via="wa">Envoyer ma demande sur WhatsApp</button></div>
+    <div class="okmsg" id="ok" role="status"></div>
+  </form>
+</div></section>
+
+<section class="fam" id="logos"><div class="wrap">
+  <h2 class="h rv">Les clubs qui me font confiance</h2>
+  <div class="lgs rv"><img src="img/logos/smcaen.png" alt="SM Caen" loading="lazy"><img src="img/logos/sch.png" alt="SC Hérouville" loading="lazy"><img src="img/logos/vikings.png" alt="Vikings de Caen" loading="lazy"><img src="img/logos/herouville-futsal.png" alt="Hérouville Futsal" loading="lazy"><img src="img/logos/cft.png" alt="Caen Football Training" loading="lazy"></div>
+</div></section>
+
+<footer><div class="wrap"><p class="mobnote">* Sur téléphone, le site est plus agréable ouvert dans votre navigateur (Safari ou Chrome).</p><span>© Gabriel Tondeur, photographe sport à Caen. <a href="mentions-legales.html" style="text-decoration:underline">Mentions légales</a></span><a href="../">Mon profil communication et événementiel</a></div></footer>
+
+<a class="fab" id="fab" href="https://wa.me/33659189721?text=Bonjour%20Gabriel%2C%20j%27aimerais%20un%20devis%20photo." target="_blank" rel="noopener" aria-label="Me contacter sur WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+<div class="mbar" id="mbar"><a href="#contact" class="btn" data-b="">Travailler avec moi</a><a href="https://wa.me/33659189721?text=Bonjour%20Gabriel%2C%20j%27aimerais%20un%20devis%20photo." class="btn wa" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a></div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo en grand">
+  <img alt="">
+  <button class="x" aria-label="Fermer">✕</button>
+  <button class="p" aria-label="Photo précédente">‹</button>
+  <button class="n" aria-label="Photo suivante">›</button>
+  <div class="c lbl"></div>
+  <div class="ex2" id="ex2"></div>
+  <a href="#contact" class="btn lbcta" id="lbcta">Travailler avec moi</a>
+</div>
+
+<script>
+var TABS=[["pro","LIGUE 3"],["handball","Handball"],["futsal","Futsal"],["football","Football amateur"],["sch","SC Hérouville"],["portraits","Portraits & Média day"]];
+var D={"pro": [["01", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "150 mm", "f/2.8", "1/1000 s", "ISO 1600"]], ["02", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "93 mm", "f/2.8", "1/1250 s", "ISO 1250"]], ["03", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "200 mm", "f/2.8", "1/1250 s", "ISO 1250"]], ["04", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "70 mm", "f/2.8", "1/1000 s", "ISO 1600"]], ["05", 480, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "166 mm", "f/2.8", "1/1250 s", "ISO 1250"]], ["06", 720, 480, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "89 mm", "f/2.8", "1/1250 s", "ISO 1250"]], ["07", 720, 480, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "73 mm", "f/2.8", "1/1250 s", "ISO 1250"]], ["08", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "123 mm", "f/2.8", "1/1250 s", "ISO 1250"]], ["09", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "160 mm", "f/2.8", "1/1250 s", "ISO 1250"]], ["10", 720, 480, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "169 mm", "f/2.8", "1/1250 s", "ISO 1250"]], ["11", 480, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "200 mm", "f/2.8", "1/1250 s", "ISO 1250"]], ["12", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "200 mm", "f/2.8", "1/1250 s", "ISO 1600"]], ["13", 480, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "70 mm", "f/2.8", "1/1250 s", "ISO 1600"]], ["14", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "70 mm", "f/3.5", "1/1000 s", "ISO 1250"]]], "handball": [["01", 576, 720, ["Sony A6400", "Sigma 70-200 mm f/2.8", "102 mm", "f/2.8", "1/800 s", "ISO 2000"]], ["02", 576, 720, ["Sony A6400", "Sigma 70-200 mm f/2.8", "173 mm", "f/2.8", "1/1600 s", "ISO 2000"]], ["03", 480, 720, ["Sony A6400", "Sigma 70-200 mm f/2.8", "90 mm", "f/2.8", "1/1600 s", "ISO 2000"]], ["04", 480, 720, ["Sony A6400", "Sigma 70-200 mm f/2.8", "182 mm", "f/2.8", "1/1250 s", "ISO 1600"]], ["05", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "200 mm", "f/2.8", "1/640 s", "ISO 2500"]], ["06", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "122 mm", "f/2.8", "1/1250 s", "ISO 2500"]], ["07", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "200 mm", "f/2.8", "1/1250 s", "ISO 2500"]], ["08", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "176 mm", "f/2.8", "1/1250 s", "ISO 2500"]], ["09", 480, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "70 mm", "f/2.8", "1/1250 s", "ISO 2500"]], ["10", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "137 mm", "f/2.8", "1/1250 s", "ISO 2500"]], ["11", 720, 377, ["Sony A6400", "Tamron 17-70 mm f/2.8", "17 mm", "f/2.8", "1/1600 s", "ISO 2000"]], ["12", 576, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "70 mm", "f/2.8", "1/1250 s", "ISO 2500"]]], "futsal": [["01", 576, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "45 mm", "f/2.8", "1/1000 s", "ISO 2000"]], ["02", 480, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "25 mm", "f/2.8", "1/1000 s", "ISO 1250"]], ["03", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "131 mm", "f/2.8", "1/1000 s", "ISO 3200"]], ["04", 576, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "66 mm", "f/2.8", "1/1000 s", "ISO 2000"]], ["05", 576, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "55 mm", "f/2.8", "1/800 s", "ISO 3200"]], ["06", 576, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "70 mm", "f/2.8", "1/800 s", "ISO 3200"]], ["07", 480, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "31 mm", "f/2.8", "1/500 s", "ISO 2000"]], ["08", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "166 mm", "f/2.8", "1/1000 s", "ISO 2500"]], ["09", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "200 mm", "f/2.8", "1/1000 s", "ISO 2500"]], ["10", 405, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "154 mm", "f/2.8", "1/1000 s", "ISO 2500"]], ["11", 480, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "200 mm", "f/2.8", "1/1000 s", "ISO 2500"]], ["12", 405, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "200 mm", "f/2.8", "1/1000 s", "ISO 2500"]]], "football": [["01", 480, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "172 mm", "f/2.8", "1/6400 s", "ISO 400"]], ["02", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "104 mm", "f/3.2", "1/6400 s", "ISO 640"]], ["03", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "129 mm", "f/2.8", "1/6400 s", "ISO 500"]], ["04", 576, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "53 mm", "f/2.8", "1/4000 s", "ISO 1000"]], ["05", 576, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "70 mm", "f/2.8", "1/4000 s", "ISO 1000"]], ["06", 720, 480, ["Sony A6400", "Sigma 70-200 mm f/2.8", "176 mm", "f/2.8", "1/4000 s", "ISO 800"]], ["07", 405, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "70 mm", "f/2.8", "1/4000 s", "ISO 320"]], ["08", 480, 720, ["Sony A6400", "Sigma 70-200 mm f/2.8", "85 mm", "f/2.8", "1/3200 s", "ISO 1000"]], ["09", 576, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "39 mm", "f/2.8", "1/3200 s", "ISO 800"]], ["11", 568, 720, ["Sony A7 IV", "Tamron 17-70 mm f/2.8", "34 mm", "f/2.8", "1/500 s", "ISO 1600"]], ["12", 480, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "150 mm", "f/2.8", "1/4000 s", "ISO 1000"]], ["13", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "131 mm", "f/2.8", "1/4000 s", "ISO 500"]], ["14", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "184 mm", "f/2.8", "1/6400 s", "ISO 500"]], ["10", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "193 mm", "f/2.8", "1/200 s", "ISO 2000"]]], "sch": [["01", 480, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "70 mm", "f/2.8", "1/4000 s", "ISO 1000"]], ["02", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "70 mm", "f/2.8", "1/500 s", "ISO 3200"]], ["03", 576, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "55 mm", "f/2.8", "1/3200 s", "ISO 1250"]], ["04", 480, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "200 mm", "f/2.8", "1/2500 s", "ISO 1000"]], ["05", 576, 720, ["Sony A6400", "Sigma 70-200 mm f/2.8", "70 mm", "f/2.8", "1/4000 s", "ISO 500"]], ["06", 405, 720, ["Sony A6400", "Sigma 70-200 mm f/2.8", "166 mm", "f/3.2", "1/4000 s", "ISO 800"]], ["07", 576, 720, ["Sony A6400", "Sigma 70-200 mm f/2.8", "70 mm", "f/3.5", "1/4000 s", "ISO 400"]], ["08", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "149 mm", "f/2.8", "1/5000 s", "ISO 400"]], ["09", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "70 mm", "f/2.8", "1/5000 s", "ISO 640"]], ["10", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "70 mm", "f/2.8", "1/6400 s", "ISO 500"]], ["11", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "166 mm", "f/2.8", "1/4000 s", "ISO 640"]], ["12", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "158 mm", "f/2.8", "1/5000 s", "ISO 640"]], ["13", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "70 mm", "f/2.8", "1/5000 s", "ISO 400"]], ["14", 576, 720, ["Sony A7 IV", "Sigma 70-200 mm f/2.8", "70 mm", "f/2.8", "1/5000 s", "ISO 400"]]], "portraits": [["01", 405, 720, null], ["02", 480, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "44 mm", "f/3.5", "1/4000 s", "ISO 400"]], ["03", 576, 720, null], ["04", 625, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "30 mm", "f/3.2", "1/4000 s", "ISO 320"]], ["05", 576, 720, null], ["06", 480, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "33 mm", "f/3.2", "1/4000 s", "ISO 400"]], ["07", 576, 720, null], ["08", 583, 720, ["Sony A6400", "Sigma 70-200 mm f/2.8", "70 mm", "f/2.8", "1/4000 s", "ISO 400"]], ["09", 480, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "56 mm", "f/3.5", "1/4000 s", "ISO 400"]], ["10", 576, 720, null], ["11", 576, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "29 mm", "f/3.2", "1/4000 s", "ISO 250"]], ["12", 528, 720, ["Sony A6400", "Tamron 17-70 mm f/2.8", "34 mm", "f/3.5", "1/4000 s", "ISO 320"]]]};
+var tabs=document.getElementById('tabs'),grid=document.getElementById('grid'),lb=document.getElementById('lb'),lbi=lb.querySelector('img'),lbc=lb.querySelector('.c'),cur='pro',idx=0;
+function esc(t){return String(t).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function label(t){for(var i=0;i<TABS.length;i++)if(TABS[i][0]==t)return TABS[i][1]}
+TABS.forEach(function(t){var b=document.createElement('button');b.setAttribute('role','tab');b.dataset.t=t[0];b.textContent=t[1];b.onclick=function(){show(t[0])};tabs.appendChild(b)});
+function show(t){cur=D[t]?t:'pro';
+  [].forEach.call(tabs.children,function(b){b.setAttribute('aria-selected',b.dataset.t==cur)});
+  grid.innerHTML='';var bigDone=false;
+  D[cur].forEach(function(p,i){var a=document.createElement('a');a.href='img/'+cur+'/'+p[0]+'.jpg';
+    var r=p[1]/p[2];
+    if(r>1.2){a.className=(!bigDone&&i<4)?'big':'w';bigDone=true}else if(r<.9)a.className='t';
+    var im=new Image();im.loading='lazy';im.decoding='async';im.alt=label(cur)+', photo '+(i+1);im.onload=function(){im.classList.add('ok')};im.src='img/'+cur+'/'+p[0]+'-s.jpg';
+    a.appendChild(im);if(p[3]){var x=document.createElement('span');x.className='ex';x.innerHTML='<b>'+esc(p[3][1])+'</b>'+esc([p[3][2],p[3][3],p[3][4],p[3][5]].filter(Boolean).join(', '));a.appendChild(x)}a.onclick=function(e){e.preventDefault();lbOpen(i)};grid.appendChild(a)});
+}
+function lbOpen(i){idx=(i+D[cur].length)%D[cur].length;lbi.src='img/'+cur+'/'+D[cur][idx][0]+'.jpg';lbi.alt=label(cur)+', photo '+(idx+1);lbc.textContent=label(cur)+', '+(idx+1)+' / '+D[cur].length;var q=D[cur][idx][3];document.getElementById('ex2').innerHTML=q?'<b>'+esc(q[0])+', '+esc(q[1])+'</b>'+esc([q[2],q[3],q[4],q[5]].filter(Boolean).join(', ')):'';lb.classList.add('on');document.body.style.overflow='hidden'}
+function lbClose(){lb.classList.remove('on');document.body.style.overflow=''}
+lb.querySelector('.x').onclick=lbClose;lb.querySelector('.p').onclick=function(){lbOpen(idx-1)};lb.querySelector('.n').onclick=function(){lbOpen(idx+1)};
+lb.onclick=function(e){if(e.target==lb)lbClose()};
+addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key=='Escape')lbClose();if(e.key=='ArrowLeft')lbOpen(idx-1);if(e.key=='ArrowRight')lbOpen(idx+1)});
+var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)lbOpen(idx+(dx<0?1:-1));sx=null});
+var h=location.hash.slice(1);show(D[h]?h:'pro');
+var nav=document.getElementById('nav');addEventListener('scroll',function(){nav.classList.toggle('solid',scrollY>40)},{passive:true});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -60px'});document.querySelectorAll('.rv').forEach(function(el){io.observe(el)})}else document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')});
+var form=document.getElementById('f'),okb=document.getElementById('ok'),via='wa';
+function pick(b,sp){if(b){form.elements.besoin.value=b}if(sp){form.elements.sport.value=sp}}
+document.querySelectorAll('[data-b]').forEach(function(el){
+  var go=function(e){if(el.tagName=='ARTICLE'||el.getAttribute('href')=='#contact'){e.preventDefault();pick(el.dataset.b,el.dataset.s);lbClose();document.getElementById('contact').scrollIntoView({behavior:'smooth'});setTimeout(function(){form.elements.nom.focus({preventScroll:true})},700)}};
+  el.addEventListener('click',go);if(el.tagName=='ARTICLE')el.addEventListener('keydown',function(e){if(e.key=='Enter')go(e)})});
+var map={pro:'Couverture de match',handball:'Couverture de match',futsal:'Couverture de match',football:'Couverture de match',sch:'Couverture de match',portraits:'Photos joueur / portrait'};
+document.getElementById('lbcta').addEventListener('click',function(e){e.preventDefault();pick(map[cur]);var sp={handball:'Handball',futsal:'Futsal',football:'Football',sch:'Football'}[cur];if(sp)form.elements.sport.value=sp;lbClose();document.getElementById('contact').scrollIntoView({behavior:'smooth'})});
+form.querySelectorAll('[data-via]').forEach(function(b){b.addEventListener('click',function(){via=b.dataset.via})});
+form.onsubmit=function(e){e.preventDefault();
+  var miss=[].filter.call(form.querySelectorAll('[required]'),function(i){return !i.value.trim()});
+  if(miss.length){miss[0].focus();okb.textContent='Merci d\'indiquer votre nom (ou club) et un moyen de vous répondre.';okb.classList.add('on');return}
+  var g=function(n){return form.elements[n].value.trim()||'non précisé'};
+  var d=g('date');if(d!='non précisé'){var p=d.split('-');d=p[2]+'/'+p[1]+'/'+p[0]}
+  var body='Bonjour Gabriel,\n\nNom / club : '+g('nom')+'\nContact : '+g('contact')+'\nSport : '+g('sport')+'\nBesoin : '+g('besoin')+'\nDate : '+d+'\nLieu : '+g('lieu')+(form.elements.msg.value.trim()?'\n\n'+form.elements.msg.value.trim():'');
+  if(via=='wa'){var a=document.createElement('a');a.href='https://wa.me/33659189721?text='+encodeURIComponent(body);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();okb.textContent='Votre demande est prête dans WhatsApp : il ne reste qu\'à appuyer sur « Envoyer ».';okb.classList.add('on');return}
+};
+document.getElementById('copy').onclick=function(){
+  var t='Nom : Gabriel Tondeur\nFonction : Photographe sport\nStructure : SC Hérouville (responsable communication & événementiel)\nVille : Caen (14), Normandie\nDisciplines : football, futsal, handball\nRéférences : SC Hérouville, Vikings de Caen, SM Caen (Ligue 3 : SM Caen contre AS Cannes ; U17 Nationaux), Hérouville Futsal, Caen Football Training\nMatériel : Sony A7 IV, Sony A6400, Sigma 70-200 f/2.8, Tamron 17-70 f/2.8\nTéléphone : 06 59 18 97 21\nE-mail : gabrieltondeur14@gmail.com\nInstagram : @gabrieltndr\nPortfolio : https://gabrieltndr.github.io/photo/';
+  var done=function(){document.getElementById('copied').textContent='Informations copiées ✓'};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fallback()})}else fallback();
+  function fallback(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){}ta.remove()}
+};
+var fab=document.getElementById('fab'),mbar=document.getElementById('mbar'),ct=document.getElementById('contact');
+function bars(){var y=scrollY,r=ct.getBoundingClientRect(),inC=r.top<innerHeight*.8&&r.bottom>0,show=y>innerHeight*.7&&!inC;fab.classList.toggle('on',show);mbar.classList.toggle('on',show)}
+addEventListener('scroll',bars,{passive:true});bars();
+</script>
+<script data-goatcounter="https://gabrieltndr.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function(){
+var OBJ=["maillot10", "ballon", "crampons", "coupe", "sifflet", "appareil", "corner", "chrono", "brassard"],SYM={"viking": "Le masque viking des Vikings de Caen", "chateau": "Le château d'eau d'Hérouville", "hache": "La hache de Caen Football Training", "eiffel": "La tour Eiffel du Sporting Club Paris", "lys": "La fleur de lys du FC Versailles", "lampe": "La lampe de mineur du RC Lens", "dragon": "Le dragon ailé de l'AS Cannes", "lion": "Le lion normand du SM Caen"},P='img/deco/';
+var ids=['manifeste','chiffres','instagram','contact','logos'];
+function rnd(seed){return function(){seed=(seed*9301+49297)%233280;return seed/233280}}
+var syms=Object.keys(SYM),si=0,oi=0;
+function place(){
+  document.querySelectorAll('.deco,.decotip').forEach(function(e){e.remove()});
+  var small=innerWidth<760,sz=small?32:52;
+  ids.forEach(function(id,n){
+    var sec=document.getElementById(id);if(!sec)return;
+    var R=sec.getBoundingClientRect(),W=R.width,H=R.height,r=rnd(n*97+11);
+    si=n*3;var boxes=[].map.call(sec.querySelectorAll(small?'form,.ig,.proof,.ph,.clubs .lg,.btn,input,select,textarea,a,button,dl':'h2,h3,p,dl,form,.ig,.svc article,.clubs div,.proof,.ph,.links,.btn,.band,.tabs,.igmore,.side2,.about'),function(e){var b=e.getBoundingClientRect();var pd=small?8:46;return [b.left-R.left-pd,b.top-R.top-pd,b.right-R.left+pd,b.bottom-R.top+pd]});
+    var layer=document.createElement('div');layer.className='deco';layer.setAttribute('aria-hidden','true');
+    var want=Math.max(small?8:6,Math.min(small?12:18,Math.round(W*H/(small?60000:55000)))),placed=[],tries=0;
+    while(placed.length<want&&tries<400){tries++;
+      var x=small?(r()<.5?r()*W*.1:W-sz-r()*W*.1):r()*(W-sz),y=r()*(H-sz);
+      var hit=boxes.some(function(b){return x+sz>b[0]&&x<b[2]&&y+sz>b[1]&&y<b[3]})||placed.some(function(p){return Math.abs(p[0]-x)<sz*1.3&&Math.abs(p[1]-y)<sz*1.3});
+      if(hit)continue;placed.push([x,y]);
+      var isSym=true,k=syms[si++%syms.length];
+      var im=new Image();im.src=P+(isSym?'sym-':'')+k+'.svg';im.alt='';im.style.left=x+'px';im.style.top=y+'px';im.style.width=(sz*(0.85+r()*0.35))+'px';im.style.setProperty('--r',Math.round(r()*40-20)+'deg');im.style.setProperty('--dx',Math.round((r()<.5?-1:1)*(small?(6+r()*8):(25+r()*30)))+'px');im.style.setProperty('--dy',Math.round(small?-(8+r()*12):-(25+r()*40))+'px');im.style.setProperty('--rr',Math.round((r()<.5?-1:1)*(12+r()*16))+'deg');im.style.setProperty('--k',((r()*.36-.18)*(small?.25:1)).toFixed(3));im.style.animationDuration=(1.8+r()*1.8).toFixed(1)+'s';im.style.animationDelay=(-r()*4).toFixed(1)+'s';
+      if(isSym){im.className='sym';im.dataset.t=SYM[k];im.dataset.k=k;im.tabIndex=-1}
+      layer.appendChild(im)}
+    sec.appendChild(layer)});
+}
+var tip=null;
+function show(e){var t=e.target;if(!t.classList||!t.classList.contains('sym'))return;hide();var sec=t.closest('section');tip=document.createElement('span');tip.className='decotip';tip.textContent=t.dataset.t;sec.appendChild(tip);tip.style.left=(t.offsetLeft+t.offsetWidth/2)+'px';tip.style.top=(t.offsetTop-6)+'px';t.classList.add('on');requestAnimationFrame(function(){tip&&tip.classList.add('on')})}
+function hide(){if(tip){tip.remove();tip=null}document.querySelectorAll('.deco .sym.on').forEach(function(e){e.classList.remove('on')})}
+document.addEventListener('mouseover',show);document.addEventListener('mouseout',function(e){if(e.target.classList&&e.target.classList.contains('sym'))hide()});
+document.addEventListener('click',function(e){if(!(e.target.classList&&e.target.classList.contains('sym')))hide()});
+
+var ticking=false;function par(){ticking=false;document.querySelectorAll('.deco').forEach(function(l){var r=l.getBoundingClientRect();l.style.setProperty('--s',Math.round(r.top+r.height/2-innerHeight/2)+'px')})}
+addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});
+var PHR={"viking": "Les Vikings attaquent !", "chateau": "Hérouvillais !", "hache": "On tranche dans la défense", "eiffel": "Paris est magique !", "lys": "Un geste royal", "lampe": "Allez les Sang et Or !", "dragon": "CANNOIS, allez !", "lion": "Allez Malherbe !"};
+function dust(sec,x,y,ch,sp){var d=document.createElement('span');d.className='dust';d.textContent=ch;var R=sec.getBoundingClientRect();d.style.left=(x-R.left)+'px';d.style.top=(y-R.top)+'px';d.style.fontSize=sp?(9+Math.random()*9)+'px':'24px';if(sp)d.classList.add('sp');else d.style.animationDuration=(2.2+ch.length*.1).toFixed(1)+'s';
+  d.style.setProperty('--x',Math.round(sp?Math.random()*40-20:0)+'px');d.style.setProperty('--y',Math.round(sp?-10-Math.random()*30:-34)+'px');d.style.setProperty('--a','0deg');sec.appendChild(d);d.addEventListener('animationend',function(){d.remove()})}
+var dr=null;
+document.addEventListener('pointerdown',function(e){var t=e.target;if(!t.classList||!t.classList.contains('sym'))return;e.preventDefault();var cs=getComputedStyle(t),m=new DOMMatrix(cs.transform);
+  dr={acc:14,ph:PHR[t.dataset.k]||'',pi:0,lx:e.clientX,ly:e.clientY,t:t,x0:e.clientX,y0:e.clientY,l:t.offsetLeft+m.m41,tp:t.offsetTop+m.m42,moved:false,id:e.pointerId};t.setPointerCapture(e.pointerId);t.classList.add('drag');t.style.left=dr.l+'px';t.style.top=dr.tp+'px';hide()});
+document.addEventListener('pointermove',function(e){if(!dr||e.pointerId!==dr.id)return;var dx=e.clientX-dr.x0,dy=e.clientY-dr.y0;if(Math.abs(dx)+Math.abs(dy)>4)dr.moved=true;
+  var stp=Math.hypot(e.clientX-dr.lx,e.clientY-dr.ly);dr.acc+=stp;dr.pa=(dr.pa||0)+stp;dr.lx=e.clientX;dr.ly=e.clientY;var sec=dr.t.closest('section');while(dr.acc>16){dr.acc-=16;dust(sec,e.clientX+(Math.random()*16-8),e.clientY+(Math.random()*16-8),'✦',1)}if(dr.ph&&(!dr.said||dr.pa>420)){dr.said=1;dr.pa=0;dust(sec,e.clientX,e.clientY-38,dr.ph,0)}
+  var lay=dr.t.parentNode,W=lay.clientWidth-dr.t.offsetWidth,H=lay.clientHeight-dr.t.offsetHeight;dr.t.style.left=Math.max(0,Math.min(W,dr.l+dx))+'px';dr.t.style.top=Math.max(0,Math.min(H,dr.tp+dy))+'px'});
+function drop(e){if(!dr||e.pointerId!==dr.id)return;var t=dr.t,moved=dr.moved;dr=null;t.classList.remove('drag');if(!moved)show({target:t})}
+document.addEventListener('pointerup',drop);document.addEventListener('pointercancel',drop);
+
+var to;addEventListener('resize',function(){clearTimeout(to);to=setTimeout(function(){si=0;oi=0;place()},250)});
+addEventListener('load',function(){si=0;oi=0;place();par()});
+})();
+</script>
+<div class="inapp" id="inapp" role="dialog" aria-live="polite"><b>Pour profiter de toutes les animations, ouvrez le site dans votre navigateur.</b><p>Touchez ••• en haut à droite, puis « Ouvrir dans le navigateur ».</p><button type="button" id="inappok">Compris</button></div>
+<script>
+(function(){var ua=navigator.userAgent||'';if(!/Instagram|FBAN|FBAV|FB_IAB|LinkedInApp|musical_ly|Bytedance|TikTok|Snapchat|Line\/|wv\)/i.test(ua))return;
+try{if(sessionStorage.getItem('inappok'))return}catch(e){}
+var p=document.getElementById('inapp');setTimeout(function(){p.classList.add('on')},1200);
+document.getElementById('inappok').onclick=function(){p.classList.remove('on');try{sessionStorage.setItem('inappok','1')}catch(e){}}})();
+</script>
+<script>
+(function(){
+// diaporama du haut de page
+var sl=document.querySelectorAll('.nhero .sl'),si=0;
+if(sl.length>1&&!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(function(){sl[si].classList.remove('on');si=(si+1)%sl.length;sl[si].classList.add('on')},5500)}
+// bandeau : ouvre l'onglet Ligue 3
+var hb=document.querySelector('.hbar');if(hb)hb.addEventListener('click',function(){if(typeof show=='function')show('pro')});
+// compteurs animés
+function count(el){var n=+el.dataset.n,p=el.dataset.p||'',s=el.dataset.s||'',t0=null,d=1400;
+  function step(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/d),v=Math.round(n*(1-Math.pow(1-k,3)));el.textContent=p+v+s;if(k<1)requestAnimationFrame(step)}requestAnimationFrame(step)}
+var cs=document.querySelectorAll('.ct b[data-n]');
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){count(e.target);co.unobserve(e.target)}})},{threshold:.4});cs.forEach(function(c){co.observe(c)})}else cs.forEach(count);
+// carte des clubs
+var PL={"caen": ["Caen et Hérouville", "SM Caen (Ligue 3 et U17 Nationaux), SC Hérouville, Vikings de Caen, Hérouville Futsal et Caen Football Training. Mes clubs, toute la saison."], "paris": ["Paris", "Sporting Club Paris, en futsal."], "versailles": ["Versailles", "FC Versailles."], "lens": ["Lens", "RC Lens."], "cannes": ["Cannes", "AS Cannes, face au SM Caen en Ligue 3."]},info=document.getElementById('mapinfo'),mks=document.querySelectorAll('.mk');
+function sel(m){mks.forEach(function(x){x.classList.toggle('sel',x===m)});var p=PL[m.dataset.p];info.innerHTML='<b></b><p></p>';info.querySelector('b').textContent=p[0];info.querySelector('p').textContent=p[1]}
+mks.forEach(function(m){m.addEventListener('click',function(){sel(m)});m.addEventListener('keydown',function(e){if(e.key=='Enter'||e.key==' '){e.preventDefault();sel(m)}})});
+document.querySelectorAll('.tg button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.tg button').forEach(function(x){x.classList.toggle('on',x===b)});var f=b.dataset.f;mks.forEach(function(m){m.classList.toggle('off',f!='all'&&m.dataset.g!=f)})})});
+})();
+
+</script>
+</body>
+</html>
